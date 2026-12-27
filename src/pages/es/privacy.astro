@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { site, analyticsId, emailHref } from '../../config/site';
+---
+<BaseLayout lang="es" path="/es/privacy/" title="Privacidad | Machin Solutions, Miami" description="Cómo Machin Solutions gestiona las consultas, las visitas a la web y el asistente local en Miami y el sur de Florida.">
+  <section class="shell section prose">
+    <h1>Privacidad</h1>
+    <h2>Consultas</h2>
+    <p>{site.formEndpoint ? 'El formulario transmite su consulta al servicio de recepción configurado.' : 'El formulario prepara un borrador en su dispositivo. Usted decide si lo envía desde su aplicación de correo o SMS. Su proveedor procesa el mensaje y los adjuntos.'} Usamos los datos de contacto y del proyecto para responder a su consulta.</p>
+    <h2>Visitas y asistente</h2>
+    <p>GitHub Pages aloja la web y recibe datos técnicos como su dirección IP. El asistente procesa sus preguntas en el navegador sin guardarlas ni enviarlas.</p>
+    <p>{analyticsId ? 'Google Analytics puede usar cookies para medir visitas, clics de contacto y actividad del formulario. Nuestros eventos incluyen página, idioma y posición del botón, sin los datos escritos.' : 'El contador público de visitas carga una imagen de hits.sh. Ese servicio recibe su dirección IP y datos del navegador al cargarla.'}</p>
+    <p>Para consultas de privacidad, escriba a <a href={emailHref() ?? undefined}>{site.email}</a>.</p>
+  </section>
+</BaseLayout>

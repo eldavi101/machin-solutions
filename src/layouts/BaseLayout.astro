@@ -6,7 +6,7 @@ import Footer from '../components/Footer.astro';
 import StickyCta from '../components/StickyCta.astro';
 import SiteAssistant from '../components/SiteAssistant.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { site, absolute } from '../config/site';
+import { site, absolute, analyticsId } from '../config/site';
 import { alternates, defaultLang, htmlLang, ogLocale, type Lang } from '../i18n';
 import { existsIn } from '../i18n/routes';
 import { useTranslations } from '../i18n/ui';
@@ -51,7 +51,7 @@ const {
   lang = defaultLang,
   crumbs,
   ogImage = '/og/machin-solutions-og.jpg',
-  ogImageAlt = 'A modern aluminium pergola over a South Florida pool deck, built by Machin Solutions.',
+  ogImageAlt = 'A modern aluminum pergola over a South Florida pool deck, built by Machin Solutions.',
   ogType = 'website',
   schema = [],
   noindex = false,
@@ -162,6 +162,29 @@ const langAlternates = noindex
         <script type="application/ld+json" set:html={JSON.stringify(block)} />
       ))
     }
+    {site.searchConsoleToken && <meta name="google-site-verification" content={site.searchConsoleToken} />}
+    {analyticsId && <script is:inline async src={'https://www.googletagmanager.com/gtag/js?id=' + analyticsId}></script>}
+    {analyticsId && <script is:inline define:vars={{ analyticsId, path, lang }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { window.dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', analyticsId, { page_location: location.origin + path, page_referrer: '' });
+      function track(name, element) {
+        const area = element.closest('header, footer, .sticky-cta, .hero-actions, .quote-form');
+        const position = area?.matches('header, footer') ? area.localName
+          : area?.matches('.hero-actions') ? 'hero' : area?.classList[0] || 'content';
+        gtag('event', name, { page_path: path, language: lang, button_position: position });
+      }
+      document.addEventListener('click', event => {
+        const link = event.target.closest('a');
+        if (!link) return;
+        const name = { 'tel:': 'click_call', 'mailto:': 'click_email', 'sms:': 'click_sms' }[link.protocol];
+        if (name) track(name, link);
+      });
+      for (const name of ['form_prepared', 'form_submitted']) {
+        document.addEventListener(name, event => track(name, event.target));
+      }
+    </script>}
   </head>
 
   <body class={bodyClass}>
@@ -171,8 +194,8 @@ const langAlternates = noindex
     <main id="main">
       <slot />
     </main>
-    <Footer lang={lang} showVisitCounter={!noindex} />
-    <StickyCta lang={lang} />
     <SiteAssistant lang={lang} />
+    <Footer lang={lang} showVisitCounter={!noindex && !analyticsId} />
+    <StickyCta lang={lang} />
   </body>
 </html>

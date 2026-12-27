@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site, analyticsId, emailHref } from '../config/site';
+---
+<BaseLayout path="/privacy/" title="Privacy | Machin Solutions, Miami" description="How Machin Solutions handles project inquiries, website visits and the local site assistant in Miami and South Florida.">
+  <section class="shell section prose">
+    <h1>Privacy</h1>
+    <h2>Project inquiries</h2>
+    <p>{site.formEndpoint ? 'The form sends your inquiry to our configured form service.' : 'The form prepares a draft on your device. You decide whether to send it in your email or text app. Your provider handles the message and attachments.'} We use your contact and project details to respond to your inquiry.</p>
+    <h2>Visits and site assistant</h2>
+    <p>GitHub Pages hosts this website and receives technical data such as your IP address. The assistant processes questions in your browser without saving or sending them.</p>
+    <p>{analyticsId ? 'Google Analytics may use cookies to measure visits, contact clicks and form activity. Our events include the page, language and button position without the details you enter.' : 'The public visit counter loads an image from hits.sh. That service receives your IP address and browser information when the image loads.'}</p>
+    <p>For privacy questions, email <a href={emailHref() ?? undefined}>{site.email}</a>.</p>
+  </section>
+</BaseLayout>

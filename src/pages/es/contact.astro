@@ -3,22 +3,20 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import QuoteForm from '../../components/QuoteForm.astro';
 import Faq from '../../components/Faq.astro';
 import { contactFaqsEs } from '../../data/faqs.es';
-import { site, callHref, emailHref, real, phoneLabel, phoneAltLabel, callAltHref, emailAltHref } from '../../config/site';
+import { site, callHref, emailHref, real, phoneLabel, emailAltHref } from '../../config/site';
 import { breadcrumbSchema, webPageSchema, organizationSchema } from '../../lib/schema';
 
 const lang = 'es' as const;
 const path = '/es/contact/';
 const title = 'Pedir Presupuesto | Machin Solutions, Miami';
 const description =
-  'Pida un presupuesto para una pérgola, un tiki hut o una estructura exterior en Miami y el sur de Florida. Mande fotos y medidas y reciba una respuesta real.';
+  'Pida un presupuesto para una pérgola, un tiki hut o una estructura exterior en Miami y el sur de Florida. Presupuesto escrito tras la visita.';
 
 const crumbs = [{ label: 'Pedir presupuesto' }];
 
 const phone = phoneLabel();
 const email = real(site.email);
 const mailto = emailHref();
-const phoneAlt = phoneAltLabel();
-const callAlt = callAltHref();
 const emailAlt = real(site.emailAlt);
 const mailtoAlt = emailAltHref();
 
@@ -61,36 +59,22 @@ const hoursLines = site.hours.map((slot) => {
       <div class="contact-copy">
         <p class="eyebrow">Presupuesto</p>
         <h1>Cuéntenos su Proyecto</h1>
-        <p class="lede">
-          El camino más rápido a una respuesta real son unas cuantas fotos y medidas
-          aproximadas. Mande eso y recibirá una lectura honesta de qué cabe, qué hace falta
-          para construirlo y cuánto cuesta — no un folleto y una llamada de seguimiento.
-        </p>
+        <p class="lede">Las fotos y medidas nos ayudan a explicar las opciones y los factores de costo. Le damos el presupuesto por escrito después de visitar el lugar.</p>
 
         <dl class="contact-details">
           <div>
             <dt>Teléfono</dt>
             <dd>
               <a href={callHref()}>
-                {phone ? phone : <span class="placeholder-token">[PHONE_NUMBER]</span>}
+                {phone}
               </a>
-              {phoneAlt && callAlt && (
-                <>
-                  <br />
-                  <a href={callAlt}>{phoneAlt}</a>
-                </>
-              )}
             </dd>
           </div>
           <div>
             <dt>Correo</dt>
             <dd>
               {
-                mailto ? (
-                  <a href={mailto}>{email}</a>
-                ) : (
-                  <span class="placeholder-token">[EMAIL]</span>
-                )
+                mailto && (<a href={mailto}>{email}</a>)
               }
               {emailAlt && mailtoAlt && (
                 <>

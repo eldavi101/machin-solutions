@@ -1,15 +1,4 @@
-/**
- * Single source of truth for every piece of business information on the site.
- *
- * Anything wrapped in [SQUARE_BRACKETS] is a deliberate placeholder that has not been
- * verified yet. Replace it here once and it updates everywhere — header, footer, CTAs,
- * contact page, structured data and Open Graph tags.
- *
- * Placeholders degrade gracefully: a "Call" button whose number is still a placeholder
- * links to /contact/ instead of producing a broken tel: link, and unverified fields are
- * omitted from JSON-LD rather than published as invented data.
- */
-
+/** Keep unknown facts null and record them in docs/datos-pendientes.md. */
 export const PLACEHOLDER = /^\[[A-Z0-9_]+\]$/;
 
 /** True when a config value is still an unfilled placeholder. */
@@ -31,15 +20,15 @@ export const site = {
   founded: null as string | null, // Not verified — leave null rather than invent a year.
 
   // ---------------------------------------------------------------------------
-  // CONTACT — replace these placeholders with the real details.
+  // CONTACT
   // ---------------------------------------------------------------------------
   // `phone` is the dialable form (used in tel: links and JSON-LD); `phoneDisplay` is
   // what visitors read. Always render phoneDisplay via phoneLabel() — rendering
-  // `phone` directly puts "+17869926153" on the page.
+  // `phone` directly puts the raw number on the page.
   phone: '+17867750816',
   phoneDisplay: '(786) 775-0816',
-  phoneAlt: '+17869926153',
-  phoneAltDisplay: '(786) 992-6153',
+  phoneAlt: null as string | null,
+  phoneAltDisplay: null as string | null,
   email: 'machindavid2@gmail.com',
   emailAlt: 'machinfarms@gmail.com',
   address: {
@@ -49,16 +38,16 @@ export const site = {
     postalCode: '33030',
     country: 'US',
   },
-  licenseNumber: '[LICENSE_NUMBER]',
+  licenseNumber: null as string | null,
 
   // ---------------------------------------------------------------------------
   // PROFILES — used for Organization.sameAs in structured data.
   // Only non-placeholder entries are emitted.
   // ---------------------------------------------------------------------------
   profiles: {
-    googleBusiness: '[GOOGLE_BUSINESS_PROFILE]',
-    facebook: '[FACEBOOK_URL]',
-    instagram: '[INSTAGRAM_URL]',
+    googleBusiness: null as string | null,
+    facebook: null as string | null,
+    instagram: null as string | null,
   },
 
   // ---------------------------------------------------------------------------
@@ -66,8 +55,10 @@ export const site = {
   // GitHub Pages serves static files only — there is no backend to post to.
   // Set this to a form endpoint (Formspree, Basin, Netlify Forms, Web3Forms, a
   // Cloudflare Worker, …) and the form starts submitting for real. Until then the
-  // form validates, then shows the visitor how to reach the business directly.
+  // form validates and opens a draft in the visitor’s email or SMS app.
   // ---------------------------------------------------------------------------
+  analyticsId: null as string | null,
+  searchConsoleToken: null as string | null,
   formEndpoint: null as string | null,
 
   hours: [
@@ -141,3 +132,5 @@ export function sameAs(): string[] {
 export function absolute(pathname: string): string {
   return new URL(pathname, site.url).href;
 }
+
+export const analyticsId = /^G-[A-Z0-9]{10}$/.test(site.analyticsId ?? '') ? site.analyticsId : null;

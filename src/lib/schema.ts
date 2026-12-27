@@ -22,7 +22,7 @@ export function organizationSchema(): Record<string, unknown> {
 
   const node: Record<string, unknown> = {
     '@context': 'https://schema.org',
-    '@type': ['HomeAndConstructionBusiness', 'GeneralContractor'],
+    '@type': real(site.licenseNumber) ? ['HomeAndConstructionBusiness', 'GeneralContractor'] : 'HomeAndConstructionBusiness',
     '@id': ORG_ID,
     name: site.name,
     url: site.url,

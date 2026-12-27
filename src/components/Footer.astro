@@ -1,5 +1,5 @@
 ---
-import { site, callHref, emailHref, real, phoneLabel, phoneAltLabel, callAltHref, emailAltHref } from '../config/site';
+import { site, callHref, emailHref, real, phoneLabel, emailAltHref } from '../config/site';
 import { landingAreas } from '../data/areas';
 import { defaultLang, localizePath, type Lang } from '../i18n';
 import { useTranslations } from '../i18n/ui';
@@ -18,8 +18,6 @@ const year = new Date().getFullYear();
 const phone = phoneLabel();
 const email = real(site.email);
 const mailto = emailHref();
-const phoneAlt = phoneAltLabel();
-const callAlt = callAltHref();
 const emailAlt = real(site.emailAlt);
 const mailtoAlt = emailAltHref();
 const licence = real(site.licenseNumber);
@@ -67,28 +65,13 @@ const columns = [
           <a class="btn btn-primary" href={L('/contact/')}>{t('cta.freeEstimate')}</a>
           <a class="footer-line" href={callHref()}>
             <span class="footer-label">{t('cta.call')}</span>
-            {phone ? phone : <span class="placeholder-token">[PHONE_NUMBER]</span>}
+            {phone}
           </a>
           {
-            phoneAlt && callAlt && (
-              <a class="footer-line" href={callAlt}>
-                <span class="footer-label">{t('cta.or')}</span>
-                {phoneAlt}
-              </a>
-            )
-          }
-          {
-            mailto ? (
-              <a class="footer-line" href={mailto}>
+            mailto && (<a class="footer-line" href={mailto}>
                 <span class="footer-label">{t('cta.email')}</span>
                 {email}
-              </a>
-            ) : (
-              <span class="footer-line">
-                <span class="footer-label">{t('cta.email')}</span>
-                <span class="placeholder-token">[EMAIL]</span>
-              </span>
-            )
+              </a>)
           }
           {
             emailAlt && mailtoAlt && (
@@ -138,16 +121,8 @@ const columns = [
       <p>&copy; {year} Machin Solutions. {t('footer.rights')}</p>
       {showVisitCounter && <VisitCounter lang={lang} />}
       <p class="footer-meta">
-        {
-          licence ? (
-            <span>{t('footer.licence')} {licence}</span>
-          ) : (
-            <span>
-              {t('footer.licence')} <span class="placeholder-token">[LICENSE_NUMBER]</span>
-            </span>
-          )
-        }
-        <span aria-hidden="true">·</span>
+        <a href={L('/privacy/')}>{lang === 'es' ? 'Privacidad' : 'Privacy'}</a>
+        {licence && <span>{t('footer.licence')} {licence}</span>}
         <span>{t('footer.serving')}</span>
       </p>
     </div>
