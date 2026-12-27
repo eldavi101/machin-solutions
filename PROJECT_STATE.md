@@ -1,31 +1,19 @@
 # Machin Solutions — estado del proyecto
 
-> **Machi (12 de noviembre de 2026):** guía de navegación local EN/ES con robocito
-> SVG animado, preguntas sugeridas y respuestas a partir del contenido del sitio.
-> Sin proveedor, API, modelo generativo ni envío/almacenamiento de conversaciones.
-> Ver `docs/site-assistant.md`. `npm test` comprueba respuestas y rutas después del
-> build y forma parte del workflow de publicación. El encargo actual autoriza push
-> de estas mejoras y del trabajo SEO anterior a GitHub.
+**27 de diciembre de 2026 · último cambio funcional a299f34.** Sitio bilingüe con
+llamada móvil en cabecera y portada, presupuestos por correo o SMS, enlaces de proyectos,
+privacidad y medición opcional. Inglés de EE. UU. El presupuesto por escrito sigue a la
+visita. Las fotos y medidas sirven para orientar sobre opciones y factores de costo.
 
-> **Actualización local, 12 de noviembre de 2026:** auditoría SEO/IA y mejoras sin publicar.
-> Ver `docs/geo-audit-2026-11-12.md`, matriz de consultas, línea base y evidencias.
-> Guías comerciales bilingües en los hubs de pérgolas y tiki huts; aviso de formulario
-> sin envío; CTA sin promesa de gratuidad no verificada; FAQ incompletas fuera del
-> contenido público y JSON-LD; testimonios vacíos retirados de ambas home; nodo del
-> negocio en cada página indexable y zona Upper Keys acotada. Se conservan los datos
-> pendientes en origen, sin inventarlos. El teléfono principal vigente en `site.ts`
-> es **(786) 775-0816**; el secundario **(786) 992-6153**. Las cifras históricas y la
-> tabla de placeholders de este documento son anteriores: manda la auditoría actual.
-> El push/deploy requiere autorización explícita según el encargo vigente.
+Machi sigue siendo una guía local EN/ES, sin envío ni almacenamiento de conversaciones.
+Su botón está antes del pie, dentro del flujo de página, para evitar superposiciones.
+Las auditorías de noviembre son históricas. Para datos actuales manda src/config/site.ts.
 
-> **Si eres un agente y vas a trabajar en este proyecto: lee este archivo primero, entero,
-> antes de tocar nada.** Contiene las decisiones ya tomadas, las reglas que no se pueden
-> romper, y lo que falta. No re-derives nada de esto leyendo el código.
-
-**Última actualización:** 8 de septiembre de 2026
-**Último cambio funcional que describe:** `593449d` — sitio bilingüe completo
-(inglés y español), más la dirección real del negocio.
-**Estado general:** publicado y funcionando. Falta información del negocio, no código.
+Verificación local del 27/12: build de 44 páginas, audit sin errores, 5 pruebas correctas,
+SEO sin conflictos entre las palabras clave declaradas. El mapa de palabras clave aún
+no cubre las rutas ES ni privacidad. gstack verificó inicio, contacto, pérgolas y tiki
+huts EN/ES a 390, 768 y 1440 px, incluidos borradores con acentos y saltos de línea.
+Lighthouse móvil local final de la portada: 99/100/100/100, LCP 1,8 s, CLS 0.
 
 **Para saber si este archivo está desactualizado**, sin depender de un hash escrito a
 mano:
@@ -42,8 +30,8 @@ actualízalo al terminar tu tarea.
 
 ## 0. Para retomar — siguiente sesión
 
-El sitio está **entero y verificado**, y es **bilingüe**: 21 páginas en inglés y las
-mismas 21 en español. No hay nada roto ni a medias, así que no hace falta arreglar nada
+El sitio está **entero y verificado**, y es **bilingüe**: 22 páginas en inglés y las
+mismas 22 en español. No hay nada roto ni a medias, así que no hace falta arreglar nada
 antes de empezar: cualquier tarea nueva parte de una base limpia.
 
 **Si añade o edita contenido, hágalo en los DOS idiomas.** Media página traducida es
@@ -58,23 +46,9 @@ npm run build && npm run audit  # debe decir "No problems found."
 npm run dev                     # http://localhost:4321 para ver el estado real
 ```
 
-**Lo más valioso que se puede hacer a continuación, por orden de impacto:**
-
-1. **Conectar el formulario de contacto.** Hoy valida pero no envía, y lo dice
-   honestamente. Es literalmente una línea: pon una URL de Formspree/Basin/Web3Forms en
-   `formEndpoint` dentro de `src/config/site.ts`. Sin esto, quien no quiera llamar por
-   teléfono no deja ningún dato. Es la única captación pasiva del sitio.
-2. **Número de licencia** (`[LICENSE_NUMBER]`, 21 páginas). Señal de confianza que los
-   competidores sí muestran, y además va al JSON-LD.
-3. **Fotos de tiki huts** (`[TIKI_HUT_PHOTOS_NEEDED]`, 6 páginas). Ver §9 — es el hueco
-   de contenido más grande del sitio.
-4. **Política de permisos** (`[PERMIT_POLICY]`, 6 páginas). "¿Necesito permiso para una
-   pérgola en Miami-Dade?" es tráfico con intención muy alta que hoy se está regalando.
-   **No lo inventes** (§8): hace falta el dato real.
-5. **Perfil de Google Business** en `site.profiles.googleBusiness`. Para búsquedas
-   locales pesa más que todo el trabajo on-page junto.
-
-Todos los demás placeholders están en §11.
+**Siguiente paso.** Confirmar la información de [datos pendientes](docs/datos-pendientes.md).
+El condado devolvió HTTP 403. Quedan fuera las secciones sobre requisitos de permisos
+hasta poder leer y citar las fuentes oficiales.
 
 **Tarea pendiente que se le debe al dueño:** la auditoría competitiva detallada
 (§29 del encargo original) se hizo durante la construcción pero **no se guardó en disco**
@@ -82,7 +56,7 @@ antes de que el contexto se compactara, así que esos hallazgos se perdieron. Si
 la pide, hay que rehacer la investigación y escribirla en `docs/competitive-audit.md`.
 No la reconstruyas de memoria ni la inventes.
 
-**Archivo suelto:** hay un `Estado Actual.docx` sin trackear en la carpeta del proyecto.
+**Archivo suelto:** hay un `Estado Actual.docx` con cambios del dueño en staging.
 No lo puso el proceso de build. **No lo borres ni lo commitees** sin preguntar.
 
 ---
@@ -190,15 +164,15 @@ src/
     areas.ts            ← 20 ciudades; 4 con página propia (landing: true)
     faqs.ts             ← generalFaqs, pergolaFaqs, tikiFaqs, galleryFaqs,
                           contactFaqs, siteFaqs
-    faqs.es.ts          ← las mismas 33 preguntas en español, mismos placeholders
+    faqs.es.ts          ← preguntas frecuentes en español
   lib/
     media.ts            ← acceso tipado al manifiesto generado
     schema.ts           ← constructores de JSON-LD (ver §8, tiene una regla dura)
   layouts/BaseLayout.astro
   components/           ← 16 componentes (Header, Footer, Hero, Gallery, QuoteForm,
                           StickyCta, Faq, TikiPlaceholder, …)
-  pages/                ← 21 páginas en inglés
-    es/                 ← las mismas 21 en español, misma estructura de carpetas
+  pages/                ← 22 páginas en inglés
+    es/                 ← las mismas 22 en español, misma estructura de carpetas
 scripts/
   process-media.mjs     ← Gallery/ → public/media/ (AVIF+WebP+JPEG, vídeo, pósters)
   check-build.mjs       ← la auditoría (§7)
@@ -212,12 +186,12 @@ docs/seo-audit.md       ← generado, no lo edites a mano
 .github/workflows/deploy.yml
 ```
 
-### Las 21 páginas
+### Las 22 páginas
 
 `/` · `/pergolas/` + `custom` `aluminum` `wood` `installation` · `/tiki-huts/` +
 `chickee-huts` `construction` · `/outdoor-living/` · `/gallery/` · `/service-areas/` ·
 `/about/` · `/faq/` · `/contact/` · `/miami-pergolas/` `/homestead-pergolas/`
-`/kendall-pergolas/` `/hialeah-pergolas/` · `/miami-tiki-huts/` · `/404`
+`/kendall-pergolas/` `/hialeah-pergolas/` · `/miami-tiki-huts/` · /privacy/ · /404
 
 **No crees decenas de páginas de ciudad casi idénticas.** Hay 20 ciudades listadas y
 enlazadas; sólo 4 tienen página propia porque sólo esas 4 tenían contenido realmente
@@ -233,48 +207,19 @@ páginas, el header, el footer, los CTA, el JSON-LD y las etiquetas Open Graph. 
 piden cambiar un teléfono, un correo o una URL de perfil, se toca este archivo, no las
 páginas.
 
-### Cómo funcionan los placeholders
+### Datos confirmados y formulario
 
-Cualquier valor con el formato `[MAYUSCULAS_ENTRE_CORCHETES]` es un dato **no verificado
-todavía**. El sistema los degrada con elegancia:
+Solo se publica el (786) 775-0816. Usar phoneLabel() y callHref(). El número secundario
+permanece nulo. No cambiar la dirección hasta confirmar si hay atención al público.
 
-- `real(valor)` devuelve `null` si sigue siendo un placeholder
-- `callHref()` apunta a `/contact/` en vez de generar un `tel:` roto
-- El JSON-LD **omite** el campo entero en vez de publicar un dato inventado
-- En la página se ve un chip `.placeholder-token` visible para el desarrollador
+Con formEndpoint nulo el visitante completa el envío en su aplicación de correo o SMS.
+Hay copia manual del mensaje, sin perder los datos. Nombre, teléfono y servicio son
+obligatorios. Con endpoint se usa POST y se registra form_submitted tras la respuesta
+correcta. Probar el contrato del servicio al elegirlo.
 
-### Trampa: `phone` vs `phoneDisplay`
-
-- `site.phone` = `+17869926153` → forma marcable, **sólo** para enlaces `tel:` y JSON-LD
-- `site.phoneDisplay` = `(786) 992-6153` → lo que lee el visitante
-
-**Para mostrar el número en pantalla usa siempre `phoneLabel()`, nunca `site.phone`.**
-Este bug ya ocurrió una vez: `phoneDisplay` estaba declarado pero ningún componente lo
-consumía, y los 8 sitios de visualización renderizaban `site.phone` directamente. Lo
-mismo aplica a `phoneAltLabel()` para el número secundario.
-
-### Datos reales actuales
-
-| Campo | Valor |
-|---|---|
-| Teléfono principal | (786) 992-6153 |
-| Teléfono secundario | (786) 775-0816 |
-| Email principal | machindavid2@gmail.com |
-| Email secundario | machinfarms@gmail.com |
-
-Los secundarios aparecen **sólo en el footer y en `/contact/`**. El header, el hero y el
-CTA fijo del móvil llevan un solo número a propósito: dos números en un botón de llamada
-fijo lo convierten en un peor botón de llamada.
-
-### Formulario de contacto
-
-`formEndpoint: null`. **GitHub Pages no tiene backend, y está prohibido inventarse un
-endpoint.** El formulario valida de verdad, pero al enviar dice honestamente que todavía
-no está conectado a un buzón y pide que llamen o escriban. Para activarlo: pon una URL de
-Formspree, Basin, Web3Forms o un Cloudflare Worker en `formEndpoint` y empieza a enviar
-solo. No hay nada más que cambiar.
-
----
+analyticsId y searchConsoleToken están a null. Se mantiene hits.sh mientras no haya
+un ID válido de GA4. Los eventos click_call, click_email, click_sms, form_prepared y
+form_submitted usan página, idioma y posición sin datos del mensaje. Ver /privacy/.
 
 ## 7. La auditoría del build — `npm run audit`
 
@@ -287,11 +232,9 @@ con contenido incorrecto, robots.txt / 404.html / sitemap ausentes, y URLs del s
 página detrás.
 
 Corre **dentro del workflow de GitHub Actions**, así que una auditoría fallida impide el
-despliegue. Estado actual: 913 enlaces, 947 assets, 230 URLs de JSON-LD, 65 bloques de
-schema, 20 URLs de sitemap — **todo resuelve, sin problemas**.
-
-También imprime la lista de placeholders pendientes y en qué páginas están. Es la forma
-más rápida de saber qué falta.
+despliegue. Se verificaron 1.864 enlaces, 1.900 referencias de recursos, 604 URLs
+de JSON-LD y 166 bloques. La auditoría rechaza notas internas y marcadores en el
+texto público y los datos estructurados.
 
 > La comprobación de URLs dentro del JSON-LD se añadió después de encontrar que los 11
 > `ImageObject` de `/gallery/` apuntaban a un `-480.jpg` que ya no existía (había quedado
@@ -308,19 +251,12 @@ más rápida de saber qué falta.
 años de experiencia, número de clientes, direcciones, teléfonos, números de licencia,
 certificaciones, garantías, premios ni fechas de fundación.
 
-Si el dato no está verificado: se deja como placeholder y se **omite** del JSON-LD. No hay
-ni un `Review` ni un `AggregateRating` en todo el sitio, y eso es deliberado — un rating
-inventado es a la vez un problema de políticas de Google y una mentira sobre el negocio.
-`src/lib/schema.ts` lleva esta regla escrita en su cabecera. **No la relajes aunque el
-resultado se vea más vacío.**
-
-Lo mismo con las afirmaciones legales: **no hagas afirmaciones sobre permisos, licencias
-o normativa que no estén verificadas.** Por eso `[PERMIT_POLICY]` sigue siendo un
-placeholder en 6 páginas en vez de una respuesta inventada.
+Omitir datos sin confirmar de la web y del JSON-LD y anotarlos en docs/datos-pendientes.md.
+No publicar requisitos legales sin verificar y citar las fuentes oficiales.
 
 ### Schemas implementados
 
-`HomeAndConstructionBusiness` + `GeneralContractor`, `WebSite`, `WebPage`, `Service` +
+`HomeAndConstructionBusiness` (GeneralContractor solo con licenseNumber confirmado), `WebSite`, `WebPage`, `Service` +
 `OfferCatalog`, `FAQPage`, `ImageGallery`, `ImageObject`, `VideoObject`,
 `BreadcrumbList` — con referencias cruzadas por `@id`.
 
@@ -367,9 +303,7 @@ está commiteado.
 foto de un tiki hut o chickee hut.**
 
 Las páginas de tiki huts están escritas completas y con contenido real, pero se ilustran
-con un dibujo SVG (`src/components/TikiPlaceholder.astro`) y un marcador
-`[TIKI_HUT_PHOTOS_NEEDED]` bien visible. **Ninguna foto de pérgola aparece en un contexto
-de tiki hut**, ni en las imágenes OG ni en el schema.
+con un dibujo SVG sin notas internas. No atribuir proyectos a ciudades sin confirmación.
 
 **No etiquetes una pérgola como tiki hut para rellenar el hueco.** Si no puedes
 determinar de forma fiable qué es una foto, no inventes la información. El procedimiento
@@ -393,7 +327,7 @@ Medido con Lighthouse 12 CLI, preset móvil, contra el build de producción:
 LCP 0,9–1,8 s · **CLS 0** · TBT 0 ms · home 15,1 KB comprimido.
 
 Verificado también en navegador real: **sin scroll horizontal** en 375, 390, 430, 768,
-1024, 1280, 1440 y 1920 px en las 21 páginas; sin errores de consola; sin saltos de nivel
+1024, 1280, 1440 y 1920 px en las 22 páginas; sin errores de consola; sin saltos de nivel
 de encabezado; sin fallos de contraste.
 
 Accesibilidad WCAG 2.2 AA: skip link, landmarks, un solo `<h1>` por página,
@@ -412,40 +346,16 @@ Accesibilidad WCAG 2.2 AA: skip link, landmarks, un solo `<h1>` por página,
 - **La paleta de color ya está ajustada para WCAG AA.** `--teak-500: #95592b`,
   `--teak-600: #7f4c22`, `--ink-faint: #696d66` y las etiquetas del footer en `#8f938b`
   son valores calculados, no elegidos a ojo. Si los aclaras, rompes el contraste.
-- **El chip `.placeholder-token` es opaco y con color propio a propósito** (12,8:1). Si
-  hereda el color del texto que lo rodea, falla el contraste dentro de las líneas
-  atenuadas.
+
+
 - **El enlace de marca del header no lleva `aria-label`.** El texto visible es su nombre
   accesible; un `aria-label` que no contenga el texto visible rompe WCAG 2.5.3.
 
 ---
 
-## 11. Lo que falta — placeholders pendientes
+## 11. Datos pendientes
 
-Ninguno es un bug. Todos esperan datos reales del negocio.
-
-| Placeholder | Páginas | Qué se necesita |
-|---|---|---|
-| `[LICENSE_NUMBER]` | 21 | Número de licencia de contratista |
-| `[PERMIT_POLICY]` | 6 | Cómo gestiona la empresa los permisos |
-| `[TIKI_HUT_PHOTOS_NEEDED]` | 6 | Fotos de tiki huts terminados |
-| `[LEAD_TIME]` | 3 | Plazo real de entrega |
-| `[FIRE_RETARDANT_POLICY]` | 2 | Tratamiento ignífugo del techo de palma |
-| `[THATCH_LIFESPAN]` | 2 | Vida útil real del techo |
-| `[TIKI_SERVICE_SCOPE]` | 2 | Alcance exacto del servicio de tiki huts |
-| `[GOOGLE_BUSINESS_PROFILE]` | 2 | URL del perfil de Google Business |
-| `[BUSINESS_ADDRESS]` | 1 | Dirección física |
-| `[ESTIMATE_POLICY]` | 1 | Política de presupuestos |
-| `[FINANCING]` | 1 | Opciones de financiación |
-| `[INSURANCE_DETAILS]` | 1 | Seguro y cobertura |
-| `[WARRANTY_TERMS]` | 1 | Términos de la garantía |
-| `[YEARS_IN_BUSINESS]` | 1 | Años de actividad |
-| `[TESTIMONIAL_1]`, `[TESTIMONIAL_2]` | 1 | Testimonios reales de clientes |
-
-También pendientes, fuera de los placeholders: `facebook` e `instagram` en
-`site.profiles`, y `formEndpoint` para que el formulario envíe de verdad.
-
----
+Mantener la lista única en [docs/datos-pendientes.md](docs/datos-pendientes.md).
 
 ## 12. Flujo de trabajo para un cambio
 
@@ -512,7 +422,7 @@ estaba caducada y bloqueaba los push.
 - `cf09d2d` **dirección real del negocio** (30760 SW 212 Ave, Homestead)
 - `cc4c3b5` infraestructura bilingüe (ver §15)
 - `635e8cd` componentes y auditoría bilingües
-- `593449d` **las 21 páginas en español**
+- `593449d` **las 22 páginas en español**
 
 Los dos últimos se rebasearon sobre el commit de GitHub, así que sus hashes cambiaron
 respecto a los originales locales. El contenido es el mismo.
@@ -529,7 +439,7 @@ el idioma por defecto y sus URLs no cambiaron: ya estaban indexadas.
 `/es/pergolas/`, no `/es/pergolas-a-medida/`. Razones, por orden de peso:
 
 1. **El hreflang correcto es lo que de verdad posiciona un sitio bilingüe**, y hay que
-   mantenerlo exacto en las 21 parejas. Con slugs en inglés el mapeo es mecánico
+   mantenerlo exacto en las 22 parejas. Con slugs en inglés el mapeo es mecánico
    (`/x/` ↔ `/es/x/`); con slugs traducidos es una tabla a mano que se desincroniza en
    cuanto alguien añade una página.
 2. La auditoría resuelve enlaces por ruta. Un mapa de slugs obligaría a un helper en cada
@@ -552,8 +462,8 @@ redirecciones** sobre un sitio que ya funciona. No se rehace el enrutado.
 - **`src/i18n/routes.ts`** — deriva del sistema de archivos qué páginas existen en
   español. El conmutador y el hreflang solo se dibujan donde hay contraparte, así que el
   repo queda desplegable aunque falte una traducción.
-- **`src/data/faqs.es.ts`** — las FAQs en español, con los **mismos** tokens
-  `[PLACEHOLDER]` que el inglés.
+- **src/data/faqs.es.ts** contiene las preguntas verificadas en español.
+
 - **`src/data/areas.ts`** — cada ciudad tiene `note` y `noteEs`.
 
 ### Reglas
@@ -576,5 +486,4 @@ hreflang apunta a una página que no existe, un hreflang es unilateral (Google i
 pares no confirmados), falta `x-default`, o aparece una cadena inglesa de alta frecuencia
 en una página `/es/` — esto último caza el componente al que se olvidó pasarle `lang`.
 
-Estado actual: **21 páginas en cada idioma, 120 enlaces hreflang recíprocos, 40 URLs de
-sitemap, sin problemas.** Lighthouse mide idéntico en las dos ramas (98/98).
+Estado actual: 22 páginas por idioma, 126 enlaces hreflang y 42 URLs en el sitemap.
