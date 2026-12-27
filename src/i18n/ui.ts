@@ -46,7 +46,6 @@ export const ui = {
     'cta.band.body':
       'Send a couple of photos and rough dimensions and you will get a real answer about what fits, what it takes and what it costs — not a brochure.',
     'areas.whereWeBuild': 'Where we build',
-    'tiki.caption': 'Tiki hut photography is being added to this gallery.',
 
     // --- breadcrumbs --------------------------------------------------------
     'crumb.home': 'Home',
@@ -91,16 +90,13 @@ export const ui = {
     'form.status.sent': 'Thank you — your request is on its way. We will be in touch shortly.',
     'form.status.failed':
       'Something went wrong sending the form. Please call or email us directly and we will pick it up straight away.',
-    'form.status.noEndpoint':
-      'Thanks — everything checks out. This demo form is not connected to a mailbox yet, so please call or email us directly and we will pick it up straight away.',
-    'form.ownerNote': 'Setup note for the site owner:',
     'form.err.generic': 'Please check this field.',
     'form.err.incomplete': 'A few details are still missing — they are marked above.',
     'form.preferToCall': 'Prefer to call?',
     'form.descriptionPlaceholder':
       'Rough size of the area, whether there is a pool or existing deck, and what you want to use the space for.',
     'form.photosHint':
-      'Photos help a lot. Mention that you have them and you will be told where to send them.',
+      'Attach photos in your email or text app before sending.',
 
     // --- footer -------------------------------------------------------------
     'footer.label': 'Footer',
@@ -112,7 +108,7 @@ export const ui = {
     'footer.about': 'About us',
     'footer.faq': 'FAQ',
     'footer.ourWork': 'Our work',
-    'footer.licence': 'Licence',
+    'footer.licence': 'License',
     'footer.serving': 'Serving Miami-Dade, Broward & the Upper Keys',
     'footer.tagline':
       'Custom pergolas, tiki huts and outdoor living structures built for South Florida backyards — Miami-Dade, Broward and the Upper Keys.',
@@ -129,9 +125,6 @@ export const ui = {
     'footer.pergolasIn': 'Pergolas in',
     'footer.tikiHutsIn': 'Tiki huts in',
 
-    // --- tiki placeholder ---------------------------------------------------
-    'tiki.meanwhile': 'In the meantime, the',
-    'tiki.galleryLink': 'pergola and outdoor living gallery',
   },
 
   es: {
@@ -164,7 +157,6 @@ export const ui = {
     'cta.band.body':
       'Mande un par de fotos y medidas aproximadas y recibirá una respuesta real sobre qué cabe, qué hace falta para construirlo y cuánto cuesta — no un folleto.',
     'areas.whereWeBuild': 'Dónde construimos',
-    'tiki.caption': 'Estamos añadiendo fotografías de tiki huts a esta galería.',
 
     // --- migas de pan -------------------------------------------------------
     'crumb.home': 'Inicio',
@@ -210,16 +202,13 @@ export const ui = {
       'Gracias — su solicitud va en camino. Nos pondremos en contacto en breve.',
     'form.status.failed':
       'Hubo un problema al enviar el formulario. Llámenos o escríbanos directamente y lo atendemos enseguida.',
-    'form.status.noEndpoint':
-      'Gracias — todo está correcto. Este formulario todavía no está conectado a un buzón, así que llámenos o escríbanos directamente y lo atendemos enseguida.',
-    'form.ownerNote': 'Nota de configuración para el dueño del sitio:',
     'form.err.generic': 'Revise este campo, por favor.',
     'form.err.incomplete': 'Faltan algunos datos — están marcados arriba.',
     'form.preferToCall': '¿Prefiere llamar?',
     'form.descriptionPlaceholder':
       'Medidas aproximadas de la zona, si hay piscina o terraza ya construida, y para qué quiere usar el espacio.',
     'form.photosHint':
-      'Las fotos ayudan mucho. Diga que las tiene y le indicaremos adónde enviarlas.',
+      'Adjunte fotos en su aplicación de correo o SMS antes de enviar.',
 
     // --- pie de página ------------------------------------------------------
     'footer.label': 'Pie de página',
@@ -248,9 +237,6 @@ export const ui = {
     'footer.pergolasIn': 'Pérgolas en',
     'footer.tikiHutsIn': 'Tiki huts en',
 
-    // --- marcador de tiki huts ----------------------------------------------
-    'tiki.meanwhile': 'Mientras tanto, la',
-    'tiki.galleryLink': 'galería de pérgolas y espacios exteriores',
   },
 } as const;
 

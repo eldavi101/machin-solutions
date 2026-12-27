@@ -64,16 +64,10 @@ const phone = phoneLabel();
       <p class="hero-lede">{body}</p>
 
       <div class="btn-row hero-actions">
-        <a class="btn btn-primary" href={primaryHref}>{primaryLabel}</a>
-        <a class="btn btn-ghost" href={secondaryHref}>{secondaryLabel}</a>
+        <a class="btn btn-primary" href={callHref()}>{lang === 'es' ? 'Llamar' : 'Call'} {phone}</a>
+        <a class="btn btn-ghost" href={primaryHref}>{primaryLabel}</a>
+        {variant === 'split' && <a href={secondaryHref}>{secondaryLabel}</a>}
       </div>
-
-      <p class="hero-call">
-        Prefer to talk it through?{' '}
-        <a href={callHref()}>
-          {phone ? phone : <span class="placeholder-token">[PHONE_NUMBER]</span>}
-        </a>
-      </p>
 
       {
         bullets.length > 0 && (
@@ -149,8 +143,6 @@ const phone = phoneLabel();
   .hero-full h1 { color: #fff; text-shadow: 0 2px 18px rgb(10 12 11 / 0.4); }
   .hero-full .hero-lede { color: #ece7de; }
   .hero-full .eyebrow { color: var(--teak-400); }
-  .hero-full .hero-call { color: #d9d3c8; }
-  .hero-full .hero-call a { color: #fff; }
   .hero-full .btn-ghost { color: #fff; border-color: rgb(255 255 255 / 0.55); }
   .hero-full .btn-ghost:hover { background: rgb(255 255 255 / 0.14); border-color: #fff; }
   .hero-full .hero-bullets { color: #ded8cd; }
@@ -186,8 +178,6 @@ const phone = phoneLabel();
     max-width: 52ch;
   }
   .hero-actions { margin-top: var(--space-m); }
-  .hero-call { margin-top: var(--space-s); font-size: 0.95rem; color: var(--ink-faint); }
-  .hero-call a { font-weight: 650; }
 
   .hero-bullets {
     margin-top: var(--space-m);
@@ -207,5 +197,11 @@ const phone = phoneLabel();
     border-radius: 50%;
     background: var(--accent);
     flex: none;
+  }
+  @media (max-width: 47.99rem) {
+    .hero-full .hero-media :global(img) { height: min(23vh, 12rem); }
+    .hero-full .hero-body { padding-block: 1.25rem; }
+    .hero-full h1 { font-size: clamp(2rem, 8vw, 2.6rem); }
+    .hero-full .hero-actions { margin-top: 1rem; }
   }
 </style>

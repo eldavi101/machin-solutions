@@ -59,7 +59,9 @@ const otherHref = showLangSwitch ? counterpart(logical, otherLang) : null;
       </span>
     </a>
 
+    <a class="mobile-call" href={callHref()} aria-label={lang === 'es' ? 'Llamar ' + phone : 'Call ' + phone}>{lang === 'es' ? 'Llamar' : 'Call'}</a>
     <button
+      aria-label={t('nav.menu')}
       type="button"
       class="nav-toggle"
       aria-expanded="false"
@@ -99,7 +101,7 @@ const otherHref = showLangSwitch ? counterpart(logical, otherLang) : null;
       </ul>
       <div class="nav-cta">
         <a class="btn btn-ghost nav-call" href={callHref()}>
-          {phone ? phone : <span class="placeholder-token">[PHONE_NUMBER]</span>}
+          {phone}
         </a>
         <a class="btn btn-primary" href={L('/contact/')}>{t('cta.freeEstimate')}</a>
       </div>
@@ -269,6 +271,19 @@ const otherHref = showLangSwitch ? counterpart(logical, otherLang) : null;
 
   @media (min-width: 76rem) {
     .nav-call { display: inline-flex; }
+  }
+  .mobile-call { display: none; }
+  @media (max-width: 61.99rem) {
+    .mobile-call { display: grid; place-items: center; background: var(--teak-600); color: white; font-weight: 700; min-height: 44px; padding-inline: .65rem; border-radius: var(--radius); text-decoration: none; }
+    .header-inner { gap: .35rem; }
+    .nav-toggle { order: 2; padding: .65rem; }
+    .primary-nav { order: 3; }
+    .nav-toggle-label { display: none; }
+  }
+  @media (max-width: 32rem) {
+    .brand-mark, .lang-current, .brand-sub { display: none; }
+    .brand-name { font-size: 1rem; }
+    .brand { flex: 1; min-width: 5rem; }
   }
 </style>
 

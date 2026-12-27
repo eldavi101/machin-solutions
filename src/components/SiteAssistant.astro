@@ -82,7 +82,8 @@ const suggestions = es ? ['Ver proyectos', 'Precio de una pérgola', 'Zonas de s
 </script>
 
 <style>
-  .robot-launch { position: fixed; right: max(18px, env(safe-area-inset-right)); bottom: calc(var(--sticky-cta-height, 0px) + 16px); z-index: 100; display: flex; align-items: center; gap: 6px; padding: 4px; border: 0; background: transparent; color: var(--ink); cursor: pointer; transition: bottom .25s ease; }
+  .site-assistant { display: grid; justify-items: center; padding-block: 1rem; }
+  .robot-launch { display: flex; align-items: center; gap: 6px; padding: 4px; border: 0; background: transparent; color: var(--ink); cursor: pointer; transition: bottom .25s ease; }
   .robot-launch[hidden] { display: none; }
   .robot-label { background: var(--sand-50); border: 1px solid var(--line-strong); border-radius: 16px 16px 3px 16px; padding: 8px 12px; font-size: .85rem; box-shadow: var(--shadow-sm); }
   .robot { overflow: visible; filter: drop-shadow(0 3px 5px #161a1820); }
@@ -112,6 +113,6 @@ const suggestions = es ? ['Ver proyectos', 'Precio de una pérgola', 'Zonas de s
   @keyframes robot-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px) rotate(-2deg); } }
   @keyframes robot-blink { 0%,42%,48%,100% { transform: scaleY(1); } 45% { transform: scaleY(.12); } }
   @keyframes robot-wave { 0%,100% { transform: rotate(0); } 50% { transform: rotate(18deg); } }
-  @media (max-width: 47.99rem) { .assistant-panel { right: 12px; } .robot-label { display: none; } }
+  @media (max-width: 47.99rem) { .assistant-panel { right: 12px; } }
   @media (prefers-reduced-motion: reduce) { .robot-body, .robot-eyes, .robot-arm { animation: none !important; } .robot-launch { transition: none; } }
 </style>
