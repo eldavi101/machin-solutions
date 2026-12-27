@@ -18,12 +18,11 @@ describe, y lo que haya cambiado).
 1. **No inventes datos del negocio.** Nunca añadas valoraciones, reseñas,
    `aggregateRating`, años de experiencia, número de clientes, direcciones, teléfonos,
    licencias, certificaciones, garantías, premios ni fecha de fundación que no estén
-   verificados. Si el dato no está confirmado, se queda como placeholder
-   `[ENTRE_CORCHETES]` y se **omite** del JSON-LD. No hay ni un `Review` ni un
-   `AggregateRating` en el sitio y así debe seguir.
+   verificados. Omite los datos sin confirmar del contenido y del JSON-LD y anótalos
+   en `docs/datos-pendientes.md`. Nunca publiques notas internas ni marcadores.
 
-2. **No hagas afirmaciones legales o sobre permisos sin verificar.** Por eso
-   `[PERMIT_POLICY]` sigue siendo un placeholder y no una respuesta inventada.
+2. **Verifica permisos y requisitos legales** en fuentes oficiales accesibles y cita
+   la fuente. Si no puedes comprobarlo, omítelo y anótalo en la lista de pendientes.
 
 3. **No toques `Gallery/`.** Es la única copia de las fotos originales sin procesar.
    No modificar, no borrar, no mover.
@@ -44,12 +43,12 @@ describe, y lo que haya cambiado).
    NO se traducen, y es deliberado — ver §15 de `PROJECT_STATE.md` antes de cambiarlo.
 
 8. **Datos del negocio → `src/config/site.ts`, nunca en las páginas.** Es la fuente única
-   para las 21 páginas, header, footer, CTAs, JSON-LD y Open Graph. Para mostrar el
+   para todas las páginas, header, footer, CTAs, JSON-LD y Open Graph. Para mostrar el
    teléfono en pantalla usa `phoneLabel()`, nunca `site.phone` (ese es sólo para `tel:`
    y JSON-LD).
 
 9. **No inventes un endpoint para el formulario.** GitHub Pages no tiene backend.
-   `formEndpoint: null` es deliberado.
+   `formEndpoint: null` es deliberado. Con valor nulo se prepara un borrador de correo o SMS y el visitante completa el envío en su aplicación. Anota el endpoint pendiente en docs/datos-pendientes.md.
 
 ## Antes de dar por terminado
 

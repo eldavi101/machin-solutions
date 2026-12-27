@@ -6,10 +6,6 @@
  * titles, missing canonicals, invalid JSON-LD, accidental localhost/example.com strings,
  * and stray TODO/FIXME markers.
  *
- * Deliberate business placeholders — [PHONE_NUMBER], [PERMIT_POLICY] and friends — are
- * reported separately as a checklist rather than as failures, because they are supposed
- * to be there until the business fills them in.
- *
  * Usage: npm run audit
  * Exits non-zero when anything in the "problems" list is non-empty.
  */
@@ -40,7 +36,7 @@ const ENGLISH_MARKERS = [
 
 const problems = [];
 const warnings = [];
-const placeholders = new Map();
+
 
 function fail(file, message) {
   problems.push(`${file}: ${message}`);
@@ -231,6 +227,7 @@ async function main() {
       schemaCount += 1;
       try {
         const parsed = JSON.parse(json);
+        checkCopy(JSON.stringify(parsed), rel);
         if (!parsed['@context']) fail(rel, 'JSON-LD block has no @context');
         if (!parsed['@type']) fail(rel, 'JSON-LD block has no @type');
         if (parsed['@type'] === 'FAQPage' && /\[[A-Z0-9_]+\]/.test(json)) {
@@ -319,11 +316,9 @@ async function main() {
       if (html.includes(marker)) fail(rel, `contains a ${marker} marker`);
     }
 
-    // --- intentional business placeholders --------------------------------
-    for (const [, token] of html.matchAll(/\[([A-Z][A-Z0-9_]{2,})\]/g)) {
-      if (!placeholders.has(token)) placeholders.set(token, new Set());
-      placeholders.get(token).add(rel);
-    }
+    const visible = html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, '')
+      .replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
+    checkCopy(visible, rel);
   }
 
   // --- sitemap and robots -------------------------------------------------
@@ -396,16 +391,6 @@ async function main() {
   console.log(`JSON-LD blocks parsed: ${schemaCount}`);
   console.log(`media payload in dist: ${(mediaBytes / 1e6).toFixed(1)} MB`);
 
-  if (placeholders.size > 0) {
-    console.log('\n--- Intentional placeholders still to fill in ---');
-    for (const [token, where] of [...placeholders].sort()) {
-      const pagesList = [...where].sort();
-      const shown = pagesList.slice(0, 4).join(', ');
-      const more = pagesList.length > 4 ? ` (+${pagesList.length - 4} more)` : '';
-      console.log(`  [${token}] — ${pagesList.length} page(s): ${shown}${more}`);
-    }
-  }
-
   if (warnings.length > 0) {
     console.log('\n--- Warnings ---');
     for (const warning of warnings) console.log(`  ${warning}`);
@@ -425,3 +410,8 @@ main().catch((error) => {
   console.error(error);
   process.exit(1);
 });
+
+function checkCopy(text, rel) {
+  if (/\[[A-Z][A-Z0-9_]*\]/.test(text) || /site owner|dueño del sitio/i.test(text))
+    fail(rel, 'Internal note or unverified value in public copy');
+}

@@ -1,4 +1,5 @@
 ---
+import { callHref, phoneLabel } from '../../../config/site';
 import ServiceDecisionGuide from '../../../components/ServiceDecisionGuide.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Hero from '../../../components/Hero.astro';
@@ -113,6 +114,11 @@ const schema = [
     secondaryHref="/es/gallery/"
     bullets={['Diseño, construcción e instalación', 'Aluminio, madera y lamas', 'Miami-Dade, Broward y los Cayos']}
   />
+  <section class="section-tight shell prose">
+    <h2>¿Cuánto cuesta una pérgola en Miami?</h2>
+    <p>El tamaño, la distancia entre postes, el techo, los cimientos y el acceso al patio influyen en el costo. Con fotos y medidas podemos orientarle. El presupuesto escrito se entrega después de la visita.</p>
+    <a class="btn btn-primary" href={callHref()}>Llamar {phoneLabel()}</a>
+  </section>
 
   <ServiceDecisionGuide service="pergolas" lang={lang} />
 

@@ -1,6 +1,6 @@
 # SEO audit — Machin Solutions
 
-Generated from the production build on 2026-11-13.
+Generated from the production build on 2026-12-27.
 
 ## Keyword → page map
 
@@ -10,47 +10,49 @@ modifiers. Nothing is targeted twice.
 
 | URL | Primary keyword | Search intent | Words |
 | --- | --- | --- | --- |
-| `/about/` | Machin Solutions pergola builders | Navigational · trust | 739 |
-| `/contact/` | pergola quote Miami | Transactional · conversion | 606 |
+| `/about/` | Machin Solutions pergola builders | Navigational · trust | 651 |
+| `/contact/` | pergola quote Miami | Transactional · conversion | 536 |
 | `/es/404/` | — | — | 97 |
-| `/es/about/` | — | — | 815 |
-| `/es/contact/` | — | — | 555 |
+| `/es/about/` | — | — | 711 |
+| `/es/contact/` | — | — | 505 |
 | `/es/faq/` | — | — | 869 |
-| `/es/gallery/` | — | — | 1227 |
-| `/es/hialeah-pergolas/` | — | — | 1211 |
-| `/es/homestead-pergolas/` | — | — | 1199 |
-| `/es/` | — | — | 1973 |
-| `/es/kendall-pergolas/` | — | — | 1143 |
-| `/es/miami-pergolas/` | — | — | 1142 |
-| `/es/miami-tiki-huts/` | — | — | 1078 |
-| `/es/outdoor-living/` | — | — | 1213 |
-| `/es/pergolas/aluminum/` | — | — | 1207 |
-| `/es/pergolas/custom/` | — | — | 1124 |
-| `/es/pergolas/` | — | — | 2960 |
-| `/es/pergolas/installation/` | — | — | 1216 |
-| `/es/pergolas/wood/` | — | — | 1035 |
+| `/es/gallery/` | — | — | 1133 |
+| `/es/hialeah-pergolas/` | — | — | 1179 |
+| `/es/homestead-pergolas/` | — | — | 1167 |
+| `/es/` | — | — | 1877 |
+| `/es/kendall-pergolas/` | — | — | 1111 |
+| `/es/miami-pergolas/` | — | — | 1110 |
+| `/es/miami-tiki-huts/` | — | — | 906 |
+| `/es/outdoor-living/` | — | — | 1181 |
+| `/es/pergolas/aluminum/` | — | — | 1175 |
+| `/es/pergolas/custom/` | — | — | 1092 |
+| `/es/pergolas/` | — | — | 2924 |
+| `/es/pergolas/installation/` | — | — | 1093 |
+| `/es/pergolas/wood/` | — | — | 1003 |
+| `/es/privacy/` | — | — | 101 |
 | `/es/service-areas/` | — | — | 667 |
-| `/es/tiki-huts/chickee-huts/` | — | — | 1099 |
-| `/es/tiki-huts/construction/` | — | — | 1052 |
-| `/es/tiki-huts/` | — | — | 2188 |
+| `/es/tiki-huts/chickee-huts/` | — | — | 907 |
+| `/es/tiki-huts/construction/` | — | — | 805 |
+| `/es/tiki-huts/` | — | — | 1904 |
 | `/faq/` | pergola cost Miami | Informational | 806 |
-| `/gallery/` | pergola gallery Miami | Commercial investigation · proof | 1186 |
-| `/hialeah-pergolas/` | pergolas Hialeah FL | Local commercial | 1181 |
-| `/homestead-pergolas/` | pergolas Homestead FL | Local commercial | 1137 |
-| `/` | pergolas and tiki huts Miami | Commercial · brand + combined service | 1851 |
-| `/kendall-pergolas/` | pergolas Kendall FL | Local commercial | 1108 |
-| `/miami-pergolas/` | pergolas Miami | Local commercial | 1125 |
-| `/miami-tiki-huts/` | tiki hut builders Miami | Local commercial | 1038 |
-| `/outdoor-living/` | outdoor living structures South Florida | Commercial · adjacent service | 1173 |
-| `/pergolas/aluminum/` | aluminum pergolas Miami | Commercial · material comparison | 1095 |
-| `/pergolas/custom/` | custom pergola design | Commercial · product detail | 1058 |
-| `/pergolas/` | pergola builders South Florida | Commercial · service hub | 2766 |
-| `/pergolas/installation/` | pergola installation Miami | Transactional · service | 1171 |
-| `/pergolas/wood/` | wood pergolas Miami | Commercial · material comparison | 964 |
+| `/gallery/` | pergola gallery Miami | Commercial investigation · proof | 1100 |
+| `/hialeah-pergolas/` | pergolas Hialeah FL | Local commercial | 1137 |
+| `/homestead-pergolas/` | pergolas Homestead FL | Local commercial | 1093 |
+| `/` | pergolas and tiki huts Miami | Commercial · brand + combined service | 1723 |
+| `/kendall-pergolas/` | pergolas Kendall FL | Local commercial | 1064 |
+| `/miami-pergolas/` | pergolas Miami | Local commercial | 1081 |
+| `/miami-tiki-huts/` | tiki hut builders Miami | Local commercial | 860 |
+| `/outdoor-living/` | outdoor living structures South Florida | Commercial · adjacent service | 1129 |
+| `/pergolas/aluminum/` | aluminum pergolas Miami | Commercial · material comparison | 1051 |
+| `/pergolas/custom/` | custom pergola design | Commercial · product detail | 1014 |
+| `/pergolas/` | pergola builders South Florida | Commercial · service hub | 2713 |
+| `/pergolas/installation/` | pergola installation Miami | Transactional · service | 1043 |
+| `/pergolas/wood/` | wood pergolas Miami | Commercial · material comparison | 919 |
+| `/privacy/` | — | — | 100 |
 | `/service-areas/` | pergola contractors Miami-Dade and Broward | Commercial · geography | 633 |
-| `/tiki-huts/chickee-huts/` | chickee hut | Informational · terminology and craft | 1058 |
-| `/tiki-huts/construction/` | tiki hut construction | Transactional · service | 994 |
-| `/tiki-huts/` | tiki huts South Florida | Commercial · service hub | 2043 |
+| `/tiki-huts/chickee-huts/` | chickee hut | Informational · terminology and craft | 864 |
+| `/tiki-huts/construction/` | tiki hut construction | Transactional · service | 752 |
+| `/tiki-huts/` | tiki huts South Florida | Commercial · service hub | 1751 |
 
 ## Page-by-page metadata
 
@@ -61,12 +63,12 @@ modifiers. Nothing is targeted twice.
 - **H1**: The People Who Measure Your Yard Are the People Who Build In It
 - **Primary keyword**: Machin Solutions pergola builders
 - **Search intent**: Navigational · trust
-- **H2 outline**: What we do · How we work · What we will not do · What we care about, in order · Credentials · Want to talk it through? · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: What we do · How we work · What we will not do · What we care about, in order · Want to talk it through? · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/contact/`
 
 - **Title** (41 chars): Request a Quote | Machin Solutions, Miami
-- **Meta description** (154 chars): Request an estimate for a pergola, tiki hut or outdoor living structure in Miami and South Florida. Send photos and dimensions and get a real answer back.
+- **Meta description** (138 chars): Request an estimate for a pergola, tiki hut or outdoor living structure in Miami and South Florida. Written estimates follow a site visit.
 - **H1**: Tell Us About Your Project
 - **Primary keyword**: pergola quote Miami
 - **Search intent**: Transactional · conversion
@@ -88,12 +90,12 @@ modifiers. Nothing is targeted twice.
 - **H1**: Quien Mide su Patio es Quien Construye en Él
 - **Primary keyword**: —
 - **Search intent**: —
-- **H2 outline**: Qué hacemos · Cómo trabajamos · Lo que no vamos a hacer · Lo que nos importa, por orden · Credenciales · ¿Quiere que lo hablemos? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
+- **H2 outline**: Qué hacemos · Cómo trabajamos · Lo que no vamos a hacer · Lo que nos importa, por orden · ¿Quiere que lo hablemos? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
 
 ### `/es/contact/`
 
 - **Title** (43 chars): Pedir Presupuesto | Machin Solutions, Miami
-- **Meta description** (156 chars): Pida un presupuesto para una pérgola, un tiki hut o una estructura exterior en Miami y el sur de Florida. Mande fotos y medidas y reciba una respuesta real.
+- **Meta description** (141 chars): Pida un presupuesto para una pérgola, un tiki hut o una estructura exterior en Miami y el sur de Florida. Presupuesto escrito tras la visita.
 - **H1**: Cuéntenos su Proyecto
 - **Primary keyword**: —
 - **Search intent**: —
@@ -169,7 +171,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Tiki Huts para Patios y Piscinas de Miami
 - **Primary keyword**: —
 - **Search intent**: —
-- **H2 outline**: Por qué un hut funciona especialmente bien en Miami · Dónde va un hut en un patio de Miami · Permisos en Miami-Dade · Rehacer el techo de un hut existente en Miami · Fotografías de tiki huts en Miami · Pida presupuesto de tiki hut en Miami · Sombra, brisa y un sitio al que salir. · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
+- **H2 outline**: Por qué un hut funciona especialmente bien en Miami · Dónde va un hut en un patio de Miami · Rehacer el techo de un hut existente en Miami · Diseño del techo de palma · Pida presupuesto de tiki hut en Miami · Sombra, brisa y un sitio al que salir. · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
 
 ### `/es/outdoor-living/`
 
@@ -205,7 +207,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Constructores de Pérgolas para Patios del Sur de Florida
 - **Primary keyword**: —
 - **Search intent**: —
-- **H2 outline**: Qué saber antes de pedir un presupuesto · Qué cambia de verdad una pérgola · Tipos de pérgola que construimos · Elegir el techo es la decisión de verdad · Diseño, construcción, instalación y mejoras · Pérgolas que hemos construido · Cómo va un proyecto de pérgola · Lo que la gente pregunta sobre pérgolas · Díganos qué quiere cubrir. · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
+- **H2 outline**: ¿Cuánto cuesta una pérgola en Miami? · Qué saber antes de pedir un presupuesto · Qué cambia de verdad una pérgola · Tipos de pérgola que construimos · Elegir el techo es la decisión de verdad · Diseño, construcción, instalación y mejoras · Pérgolas que hemos construido · Cómo va un proyecto de pérgola · Lo que la gente pregunta sobre pérgolas · Díganos qué quiere cubrir. · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
 
 ### `/es/pergolas/installation/`
 
@@ -214,7 +216,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Instalación de Pérgolas en Miami y el Sur de Florida
 - **Primary keyword**: —
 - **Search intent**: —
-- **H2 outline**: Exenta o adosada · Trabajar con lo que ya hay · Cuánto tarda · Permisos y aprobaciones · Qué pasa de verdad en su patio · La secuencia completa del proyecto · Concierte una visita técnica · ¿Listo para construirla? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
+- **H2 outline**: Exenta o adosada · Trabajar con lo que ya hay · Cuánto tarda · Qué pasa de verdad en su patio · La secuencia completa del proyecto · Concierte una visita técnica · ¿Listo para construirla? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
 
 ### `/es/pergolas/wood/`
 
@@ -224,6 +226,15 @@ modifiers. Nothing is targeted twice.
 - **Primary keyword**: —
 - **Search intent**: —
 - **H2 outline**: Los argumentos a favor de la madera · Qué le cuesta la madera, sin adornos · El camino intermedio: aspecto madera sobre estructura de aluminio · Sustituir una pérgola de madera deteriorada · Cómo decidir · Pregunte por una obra en madera · ¿Madera, aluminio o algo intermedio? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
+
+### `/es/privacy/`
+
+- **Title** (36 chars): Privacidad | Machin Solutions, Miami
+- **Meta description** (117 chars): Cómo Machin Solutions gestiona las consultas, las visitas a la web y el asistente local en Miami y el sur de Florida.
+- **H1**: Privacidad
+- **Primary keyword**: —
+- **Search intent**: —
+- **H2 outline**: Consultas · Visitas y asistente · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
 
 ### `/es/service-areas/`
 
@@ -241,7 +252,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Chickee Huts: la Estructura de Sombra Original del Sur de Florida
 - **Primary keyword**: —
 - **Search intent**: —
-- **H2 outline**: Chickee, tiki hut, choza de palma: ¿qué diferencia hay? · Cómo se construye de verdad un chickee · Qué implica tener uno · Permisos y normativa local · Fotografías de chickee huts · Pregunte por un chickee hut · Una estructura que merece la pena hacer bien. · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
+- **H2 outline**: Chickee, tiki hut, choza de palma: ¿qué diferencia hay? · Cómo se construye de verdad un chickee · Qué implica tener uno · Diseño del techo de palma · Pregunte por un chickee hut · Una estructura que merece la pena hacer bien. · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
 
 ### `/es/tiki-huts/construction/`
 
@@ -250,7 +261,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Construcción de Tiki Huts en el Sur de Florida
 - **Primary keyword**: —
 - **Search intent**: —
-- **H2 outline**: Cómo se levanta un hut · Obra residencial y comercial · Reposición de palma y reparación · Plazos y permisos · Fotografías de obra · Pida presupuesto de tiki hut · ¿Obra nueva o un techo que ya cumplió? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
+- **H2 outline**: Cómo se levanta un hut · Obra residencial y comercial · Reposición de palma y reparación · Plazos del proyecto · Diseño del techo de palma · Pida presupuesto de tiki hut · ¿Obra nueva o un techo que ya cumplió? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
 
 ### `/es/tiki-huts/`
 
@@ -259,7 +270,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Tiki Huts y Chickee Huts, Construidos a la Manera Tradicional
 - **Primary keyword**: —
 - **Search intent**: —
-- **H2 outline**: Qué saber antes de pedir un presupuesto · Por qué un tiki hut y no una pérgola · ¿Tiki hut o chickee hut? · Estructuras de tiki hut · Fotografías de tiki huts · Materiales y cómo envejecen · Permisos · Cómo va un proyecto de tiki hut · Pregunte por un tiki hut · Lo que la gente pregunta sobre los tiki huts · ¿Pensando en un hut para el patio? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
+- **H2 outline**: Qué saber antes de pedir un presupuesto · Por qué un tiki hut y no una pérgola · ¿Tiki hut o chickee hut? · Estructuras de tiki hut · Diseño del techo de palma · Materiales y cómo envejecen · Cómo va un proyecto de tiki hut · Pregunte por un tiki hut · Lo que la gente pregunta sobre los tiki huts · ¿Pensando en un hut para el patio? · Pérgolas · Tiki Huts · Empresa · Zonas de servicio principales
 
 ### `/faq/`
 
@@ -291,7 +302,7 @@ modifiers. Nothing is targeted twice.
 ### `/homestead-pergolas/`
 
 - **Title** (47 chars): Pergolas Homestead FL | Custom Pergola Builders
-- **Meta description** (164 chars): Pergolas built for Homestead backyards — wide, open, treeless lots with full sun and real wind exposure. Aluminium structures sized for the span and the conditions.
+- **Meta description** (163 chars): Pergolas built for Homestead backyards — wide, open, treeless lots with full sun and real wind exposure. Aluminum structures sized for the span and the conditions.
 - **H1**: Pergolas in Homestead: Shade Where There Is None
 - **Primary keyword**: pergolas Homestead FL
 - **Search intent**: Local commercial
@@ -309,20 +320,20 @@ modifiers. Nothing is targeted twice.
 ### `/kendall-pergolas/`
 
 - **Title** (56 chars): Pergolas Kendall FL | Patio Covers &amp; Pool Structures
-- **Meta description** (166 chars): Pergolas in Kendall — extending established patios, working around existing screen enclosures and pool cages, and replacing timber structures that have had their day.
+- **Meta description** (164 chars): Pergolas in Kendall — extending established patios, working around existing screen enclosures and pool cages, and replacing wood structures that have had their day.
 - **H1**: Pergolas in Kendall, Working With What Is Already There
 - **Primary keyword**: pergolas Kendall FL
 - **Search intent**: Local commercial
-- **H2 outline**: Screen enclosures and pool cages · Replacing a timber structure that has gone · Mature landscaping changes the design · Structures built around existing pools and decks · Get a pergola quote in Kendall · Extending, replacing, or starting fresh? · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: Screen enclosures and pool cages · Replacing a wood structure that has gone · Mature landscaping changes the design · Structures built around existing pools and decks · Get a pergola quote in Kendall · Extending, replacing, or starting fresh? · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/miami-pergolas/`
 
-- **Title** (54 chars): Pergolas Miami FL | Pergola Contractors &amp; Builders
-- **Meta description** (162 chars): Pergola builders working across Miami — Coconut Grove, Coral Gables, Pinecrest, Shenandoah and the Roads. Custom aluminium and wood structures for city backyards.
+- **Title** (48 chars): Pergola Builders in Miami, FL | Machin Solutions
+- **Meta description** (149 chars): Pergola builders in Miami — Coconut Grove, Coral Gables, Pinecrest, Shenandoah and the Roads. Custom aluminum and wood structures for city backyards.
 - **H1**: Pergolas in Miami, Built for City Backyards
 - **Primary keyword**: pergolas Miami
 - **Search intent**: Local commercial
-- **H2 outline**: What building a pergola in Miami actually involves · The sun problem nobody plans for · Materials for a Miami lot · Neighbourhoods we work in · Pergolas we have built around Miami · Get a pergola quote in Miami · Miami backyard that needs shade? · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: What building a pergola in Miami actually involves · The sun problem nobody plans for · Materials for a Miami lot · Neighborhoods we work in · Pergolas we have built around Miami · Get a pergola quote in Miami · Miami backyard that needs shade? · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/miami-tiki-huts/`
 
@@ -331,7 +342,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Tiki Huts for Miami Backyards and Pool Decks
 - **Primary keyword**: tiki hut builders Miami
 - **Search intent**: Local commercial
-- **H2 outline**: Why a hut works particularly well in Miami · Where a hut goes in a Miami yard · Permits in Miami-Dade · Re-thatching an existing Miami hut · Miami tiki hut photography · Get a tiki hut quote in Miami · Shade, breeze and somewhere to go. · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: Why a hut works particularly well in Miami · Where a hut goes in a Miami yard · Re-thatching an existing Miami hut · Thatch roof design · Get a tiki hut quote in Miami · Shade, breeze and somewhere to go. · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/outdoor-living/`
 
@@ -349,12 +360,12 @@ modifiers. Nothing is targeted twice.
 - **H1**: Aluminum Pergolas for Miami Heat, Rain and Salt Air
 - **Primary keyword**: aluminum pergolas Miami
 - **Search intent**: Commercial · material comparison
-- **H2 outline**: Why aluminium wins here specifically · What an aluminium structure can carry · An honest comparison · Louvered or solid? · Price an aluminium pergola · Not sure which roof your yard needs? · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: Why aluminum wins here specifically · What an aluminum structure can carry · An honest comparison · Louvered or solid? · Price an aluminum pergola · Not sure which roof your yard needs? · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/pergolas/custom/`
 
 - **Title** (47 chars): Custom Pergola Design | Drawn for Your Own Yard
-- **Meta description** (164 chars): Custom pergola design for South Florida homes: spans, post positions, roof type and finishes drawn for your space instead of picked from a catalogue of stock sizes.
+- **Meta description** (162 chars): Custom pergola design for South Florida homes: spans, post positions, roof type and finishes drawn for your space instead of picked from a catalog of stock sizes.
 - **H1**: Custom Pergolas, Drawn for the Yard They Go Into
 - **Primary keyword**: custom pergola design
 - **Search intent**: Commercial · product detail
@@ -363,11 +374,11 @@ modifiers. Nothing is targeted twice.
 ### `/pergolas/`
 
 - **Title** (52 chars): Pergola Builders in South Florida | Machin Solutions
-- **Meta description** (155 chars): Pergola builders serving Miami-Dade, Broward and the Keys. Aluminium, wood, louvered and solid-roof structures for pool decks, patios and outdoor kitchens.
+- **Meta description** (154 chars): Pergola builders serving Miami-Dade, Broward and the Keys. Aluminum, wood, louvered and solid-roof structures for pool decks, patios and outdoor kitchens.
 - **H1**: Pergola Builders for South Florida Backyards
 - **Primary keyword**: pergola builders South Florida
 - **Search intent**: Commercial · service hub
-- **H2 outline**: What to know before requesting a quote · What a pergola actually changes · Pergola types we build · Choosing the roof is the real decision · Design, construction, installation and upgrades · Pergolas we have built · How a pergola project runs · What people ask about pergolas · Tell us what you want to cover. · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: How much does a pergola cost in Miami? · What to know before requesting a quote · What a pergola actually changes · Pergola types we build · Choosing the roof is the real decision · Design, construction, installation and upgrades · Pergolas we have built · How a pergola project runs · What people ask about pergolas · Tell us what you want to cover. · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/pergolas/installation/`
 
@@ -376,16 +387,25 @@ modifiers. Nothing is targeted twice.
 - **H1**: Pergola Installation in Miami & South Florida
 - **Primary keyword**: pergola installation Miami
 - **Search intent**: Transactional · service
-- **H2 outline**: Freestanding or attached · Working around what is already there · How long it takes · Permits and approvals · What actually happens in your yard · The full project sequence · Book a site visit · Ready to get it built? · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: Freestanding or attached · Working around what is already there · How long it takes · What actually happens in your yard · The full project sequence · Book a site visit · Ready to get it built? · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/pergolas/wood/`
 
-- **Title** (55 chars): Wood Pergolas Miami | Timber &amp; Wood-Look Structures
-- **Meta description** (158 chars): Wood pergolas in Miami and South Florida — when real timber is the right call, what it costs you in maintenance, and the wood-look alternatives that avoid it.
-- **H1**: Wood Pergolas: When Timber Is Genuinely the Right Choice
+- **Title** (53 chars): Wood Pergolas Miami | Wood &amp; Wood-Look Structures
+- **Meta description** (156 chars): Wood pergolas in Miami and South Florida — when real wood is the right call, what it costs you in maintenance, and the wood-look alternatives that avoid it.
+- **H1**: When to Choose a Wood Pergola in Miami
 - **Primary keyword**: wood pergolas Miami
 - **Search intent**: Commercial · material comparison
-- **H2 outline**: The case for timber · What timber costs you, honestly · The middle road: wood-look on an aluminium frame · Replacing a timber pergola that has failed · How to decide · Ask about a timber build · Wood, aluminium, or something in between? · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: The case for wood · What wood costs you, honestly · The middle road: wood-look on an aluminum frame · Replacing a wood pergola that has failed · How to decide · Ask about a wood build · Wood, aluminum, or something in between? · Pergolas · Tiki Huts · Company · Popular service areas
+
+### `/privacy/`
+
+- **Title** (33 chars): Privacy | Machin Solutions, Miami
+- **Meta description** (119 chars): How Machin Solutions handles project inquiries, website visits and the local site assistant in Miami and South Florida.
+- **H1**: Privacy
+- **Primary keyword**: —
+- **Search intent**: —
+- **H2 outline**: Project inquiries · Visits and site assistant · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/service-areas/`
 
@@ -403,7 +423,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Chickee Huts: The Original South Florida Shade Structure
 - **Primary keyword**: chickee hut
 - **Search intent**: Informational · terminology and craft
-- **H2 outline**: Chickee, tiki hut, thatched hut — what is the difference? · How a chickee is actually built · What owning one involves · Permits and local rules · Chickee hut photography · Ask about a chickee hut · A structure worth getting right. · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: Chickee, tiki hut, thatched hut — what is the difference? · How a chickee is actually built · What owning one involves · Thatch roof design · Ask about a chickee hut · A structure worth getting right. · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/tiki-huts/construction/`
 
@@ -412,7 +432,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Tiki Hut Construction in South Florida
 - **Primary keyword**: tiki hut construction
 - **Search intent**: Transactional · service
-- **H2 outline**: How a hut goes up · Residential and commercial builds · Re-thatching and repair · Timelines and permits · Construction photography · Get a tiki hut estimate · New build or a roof that has had its day? · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: How a hut goes up · Residential and commercial builds · Re-thatching and repair · Project timing · Thatch roof design · Get a tiki hut estimate · New build or a roof that has had its day? · Pergolas · Tiki Huts · Company · Popular service areas
 
 ### `/tiki-huts/`
 
@@ -421,7 +441,7 @@ modifiers. Nothing is targeted twice.
 - **H1**: Tiki Huts and Chickee Huts, Built the Traditional Way
 - **Primary keyword**: tiki huts South Florida
 - **Search intent**: Commercial · service hub
-- **H2 outline**: What to know before requesting a quote · Why a tiki hut and not a pergola · Tiki hut or chickee hut? · Tiki hut structures · Tiki hut photography · Materials and how they age · Permits · How a tiki hut project runs · Ask about a tiki hut · What people ask about tiki huts · Thinking about a hut in the backyard? · Pergolas · Tiki Huts · Company · Popular service areas
+- **H2 outline**: What to know before requesting a quote · Why a tiki hut and not a pergola · Tiki hut or chickee hut? · Tiki hut structures · Thatch roof design · Materials and how they age · How a tiki hut project runs · Ask about a tiki hut · What people ask about tiki huts · Thinking about a hut in the backyard? · Pergolas · Tiki Huts · Company · Popular service areas
 
 ## Cannibalization check
 
@@ -476,7 +496,9 @@ Pages with no declared primary keyword (add them to `scripts/seo-map.mjs`):
 - `/es/pergolas/`
 - `/es/pergolas/installation/`
 - `/es/pergolas/wood/`
+- `/es/privacy/`
 - `/es/service-areas/`
 - `/es/tiki-huts/chickee-huts/`
 - `/es/tiki-huts/construction/`
 - `/es/tiki-huts/`
+- `/privacy/`

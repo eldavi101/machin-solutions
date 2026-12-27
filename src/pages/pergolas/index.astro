@@ -1,4 +1,5 @@
 ---
+import { callHref, phoneLabel } from '../../config/site';
 import ServiceDecisionGuide from '../../components/ServiceDecisionGuide.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Hero from '../../components/Hero.astro';
@@ -14,7 +15,7 @@ import { serviceSchema, breadcrumbSchema, webPageSchema } from '../../lib/schema
 const path = '/pergolas/';
 const title = 'Pergola Builders in South Florida | Machin Solutions';
 const description =
-  'Pergola builders serving Miami-Dade, Broward and the Keys. Aluminium, wood, louvered and solid-roof structures for pool decks, patios and outdoor kitchens.';
+  'Pergola builders serving Miami-Dade, Broward and the Keys. Aluminum, wood, louvered and solid-roof structures for pool decks, patios and outdoor kitchens.';
 
 const crumbs = [{ label: 'Pergolas' }];
 
@@ -27,12 +28,12 @@ const types = [
   {
     name: 'Aluminum pergolas',
     href: '/pergolas/aluminum/',
-    body: 'Powder-coated aluminium frames that do not rot, warp or feed termites, and hold their finish through years of sun and salt air.',
+    body: 'Powder-coated aluminum frames that do not rot, warp or feed termites, and hold their finish through years of sun and salt air.',
   },
   {
     name: 'Wood pergolas',
     href: '/pergolas/wood/',
-    body: 'Real timber where the warmth matters and the maintenance is understood — usually under canopy or against an older house.',
+    body: 'Real wood where the warmth matters and the maintenance is understood — usually under canopy or against an older house.',
   },
   {
     name: 'Modern pergolas',
@@ -103,8 +104,13 @@ const schema = [
     primaryLabel="Get an Estimate"
     secondaryLabel="See pergola projects"
     secondaryHref="/gallery/"
-    bullets={['Design, build and install', 'Aluminium, wood and louvered', 'Miami-Dade, Broward & the Keys']}
+    bullets={['Design, build and install', 'Aluminum, wood and louvered', 'Miami-Dade, Broward & the Keys']}
   />
+  <section class="section-tight shell prose">
+    <h2>How much does a pergola cost in Miami?</h2>
+    <p>Size, post spacing, roof material, footings and access to the yard all affect cost. Photos and measurements help us compare options. We provide a written estimate after the site visit.</p>
+    <a class="btn btn-primary" href={callHref()}>Call {phoneLabel()}</a>
+  </section>
 
   <ServiceDecisionGuide service="pergolas" />
 

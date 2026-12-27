@@ -31,7 +31,7 @@ export const valueProps: Record<Lang, ValueProp[]> = {
   en: [
     {
       icon: 'draw',
-      title: 'Drawn for your yard, not picked from a catalogue',
+      title: 'Drawn for your yard, not picked from a catalog',
       body: 'Spans, post positions and roof type follow the space, the pool, the door you walk out of and where the sun actually lands.',
     },
     {

@@ -6,7 +6,7 @@ import { answerQuestion } from '../src/lib/site-assistant.mjs';
 test('commercial intent outranks generic service and keeps unknown pricing honest', () => {
   const answers = answerQuestion('How much does a pergola cost?');
   assert.equal(answers[0].id, 'price');
-  assert.match(answers[0].text, /no verified price list/);
+  assert.match(answers[0].text, /written estimate after the site visit/);
 });
 test('Spanish accents and inflected service words find localized routes', () => {
   assert.equal(answerQuestion('¿Cuánto cuesta una pérgola?', 'es')[0].id, 'price');

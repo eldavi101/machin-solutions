@@ -25,15 +25,6 @@ const Heading = headingLevel;
 // Keep unanswered business questions in the data backlog, outside public copy and schema.
 const publishedFaqs = faqs.filter((faq) => !/\[[A-Z0-9_]+\]/.test(faq.answer));
 
-/** Turns [PLACEHOLDER_TOKENS] into visibly marked spans without allowing raw HTML through. */
-function render(answer: string): string {
-  return answer
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/\[([A-Z0-9_]+)\]/g, '<span class="placeholder-token">[$1]</span>');
-}
-
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -62,7 +53,7 @@ const faqSchema = {
               <span class="faq-icon" aria-hidden="true" />
             </summary>
             <div class="faq-answer">
-              <p set:html={render(faq.answer)} />
+              <p>{faq.answer}</p>
             </div>
           </details>
         ))

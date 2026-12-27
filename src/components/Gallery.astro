@@ -63,7 +63,8 @@ const items = shown.flatMap((project) =>
 
 <div class="gallery" data-gallery>
   {
-    shown.map((project) => (
+    shown.map((project, index) => (
+      <>
       <article class="project" data-category={project.category}>
         <div class="project-media">
           {project.images.map((image, index) => (
@@ -100,7 +101,7 @@ const items = shown.flatMap((project) =>
         </div>
 
         <div class="project-body">
-          <p class="project-tag">{categoryLabels[project.category]}</p>
+          <p class="project-tag"><a href={localizePath('/' + project.category + '/', lang)}>{categoryLabels[project.category]}</a></p>
           <Heading class="project-title">{project.title}</Heading>
           <p class="project-summary">{project.summary}</p>
           {project.features.length > 0 && (
@@ -112,6 +113,8 @@ const items = shown.flatMap((project) =>
           )}
         </div>
       </article>
+      {filters && index === 1 && <a class="btn btn-primary" href={localizePath('/contact/', lang)}>{t('cta.freeEstimate')}</a>}
+      </>
     ))
   }
 </div>

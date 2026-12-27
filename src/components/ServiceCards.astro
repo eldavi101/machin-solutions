@@ -1,4 +1,5 @@
 ---
+import { defaultLang, type Lang } from '../i18n';
 import Picture from './Picture.astro';
 import TikiPlaceholder from './TikiPlaceholder.astro';
 import { image as findImage } from '../lib/media';
@@ -14,11 +15,12 @@ export interface ServiceCard {
 }
 
 export interface Props {
+  lang?: Lang;
   cards: ServiceCard[];
   headingLevel?: 'h2' | 'h3';
 }
 
-const { cards, headingLevel = 'h3' } = Astro.props;
+const { lang = defaultLang, cards, headingLevel = 'h3' } = Astro.props;
 const Heading = headingLevel;
 ---
 
@@ -36,7 +38,7 @@ const Heading = headingLevel;
               />
             </a>
           ) : (
-            <TikiPlaceholder compact caption="Tiki hut photography is on its way." />
+            <TikiPlaceholder lang={lang} compact />
           )}
         </div>
 

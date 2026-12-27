@@ -1,16 +1,4 @@
-/**
- * FAQ content in Spanish.
- *
- * Same shape and the same rules as `faqs.ts`: every answer is written to be genuinely
- * useful to someone deciding whether to build, and where an answer would depend on
- * business facts that have not been verified (permits, warranty, lead times, financing)
- * it says so and leaves the SAME [PLACEHOLDER] token as the English version — so
- * filling one in tells you to fill in the other, and `npm run audit` counts both.
- *
- * Written for a South Florida reader, not translated word for word: "presupuesto"
- * rather than "estimado", "visita técnica" rather than "visita al sitio", "permisos"
- * rather than "permisas". Nothing here claims anything the English does not.
- */
+/** Publish only confirmed answers. See docs/datos-pendientes.md. */
 
 import type { Faq } from './faqs';
 
@@ -24,17 +12,7 @@ export const generalFaqsEs: Faq[] = [
   {
     question: '¿Cuánto cuesta una pérgola o un tiki hut en el sur de Florida?',
     answer:
-      'El precio lo marcan la luz que hay que salvar, la altura, el material y lo que va integrado en la estructura. Una pérgola compacta de dos postes sobre una parrilla está en un extremo; una estructura ancha en voladizo con techo aislado, iluminación, ventiladores, pared para televisor y cocina exterior completa está en el otro. La respuesta honesta es que una cifra dada antes de ver el patio es una suposición. Mande fotos y medidas aproximadas por el formulario y recibirá una cifra real para su proyecto.',
-  },
-  {
-    question: '¿Necesito permiso para una pérgola o un tiki hut?',
-    answer:
-      'Los permisos los fija el departamento de edificación de su ciudad o condado, y lo que exigen depende de la estructura: tamaño, altura, si va adosada a la casa, cómo se ancla y dónde se sitúa en la parcela. Los requisitos no son iguales en Miami-Dade, Broward y el condado de Monroe. [PERMIT_POLICY] — indique aquí si Machin Solutions tramita el permiso, trabaja junto al permiso que usted saque, o le remite a un gestor.',
-  },
-  {
-    question: '¿Cuánto tarda un proyecto desde la primera llamada hasta la estructura terminada?',
-    answer:
-      'La obra en sí suele ser la parte más corta. La mayor parte del calendario se va en revisiones de diseño, planos de ingeniería cuando hacen falta, la revisión del permiso en el departamento de edificación y los plazos de fabricación del aluminio a medida. [LEAD_TIME] — añada aquí plazos reales cuando los tenga.',
+      'El precio lo marcan la luz que hay que salvar, la altura, el material y lo que va integrado en la estructura. Una pérgola compacta de dos postes sobre una parrilla está en un extremo; una estructura ancha en voladizo con techo aislado, iluminación, ventiladores, pared para televisor y cocina exterior completa está en el otro. Las fotos y medidas nos ayudan a explicar las opciones y los factores de costo. Le damos el presupuesto por escrito después de visitar el lugar.',
   },
   {
     question: '¿En qué zonas trabajan?',
@@ -95,24 +73,9 @@ export const tikiFaqsEs: Faq[] = [
       'Tradicionalmente, una estructura de ciprés o madera tratada que sostiene un techo de hojas de palma sabal, colocadas en capas gruesas y con mucha pendiente para que el agua corra por fuera y el interior se mantenga seco y en sombra. También existe la palma sintética, que dura más y pide menos mantenimiento, a costa de parte del carácter.',
   },
   {
-    question: '¿Cuánto dura un techo de palma y se puede rehacer?',
-    answer:
-      'La palma natural es una superficie de desgaste: se curte, se adelgaza y acaba necesitando reposición, y la velocidad depende de la exposición al sol, la lluvia, la cobertura de árboles y de cómo se construyó el techo. Rehacer el techo es parte normal de tener uno: la estructura se queda, el techo se renueva. [THATCH_LIFESPAN] — añada la duración y el intervalo de reposición que esté dispuesto a sostener.',
-  },
-  {
     question: '¿Es buena idea un tiki hut junto a la piscina?',
     answer:
       'Es de los mejores usos que tienen. Un techo de palma con los lados abiertos da sombra profunda sin cortar la brisa, que es justo lo que se quiere junto a una piscina en julio, y la estructura se lee como un destino dentro del patio y no como una prolongación de la casa.',
-  },
-  {
-    question: '¿Los tiki huts necesitan permiso?',
-    answer:
-      'Depende de su departamento de edificación, del tamaño y la altura de la estructura y de cómo se ancle, y las normas no son iguales en Miami-Dade, Broward y el condado de Monroe. Algunas administraciones tratan ciertas estructuras chickee tradicionales de forma distinta a otras construcciones auxiliares. No tome como respuesta una respuesta general de una página web: [PERMIT_POLICY] — indique cómo lo gestiona Machin Solutions.',
-  },
-  {
-    question: '¿Reparan o rehacen el techo de un hut que no construyeron ustedes?',
-    answer:
-      '[TIKI_SERVICE_SCOPE] — confirme aquí si se ofrecen reparación, reposición de palma y mantenimiento de huts existentes, y qué límites hay sobre lo que se puede intervenir.',
   },
 ];
 
@@ -141,11 +104,6 @@ export const contactFaqsEs: Faq[] = [
     question: '¿Qué conviene incluir para recibir una respuesta útil rápido?',
     answer:
       'Fotos del espacio desde dos o tres ángulos, medidas aproximadas de la zona que quiere cubrir, si hay piscina o terraza ya construida, y qué quiere hacer debajo: comer, cocina, estar, sombra sobre una zona de juegos. Con eso suele bastar para darle una dirección real en la primera respuesta.',
-  },
-  {
-    question: '¿El presupuesto es gratis?',
-    answer:
-      '[ESTIMATE_POLICY] — indique aquí si los presupuestos y las visitas técnicas son gratuitos, y con qué condiciones.',
   },
 ];
 
@@ -192,11 +150,6 @@ export const siteFaqsEs: Faq[] = [
     question: '¿Cuál es la mejor época del año para construir en el sur de Florida?',
     answer:
       'La estación seca es más cómoda para el calendario: el hormigonado de las zapatas y el trabajo de palma la prefieren, y hay menos retrasos por lluvia. Dicho eso, la mayor parte del tiempo de un proyecto se va en diseño, revisión y fabricación más que en días de obra, así que lo práctico es empezar la conversación bastante antes de la temporada en la que quiere usar el espacio.',
-  },
-  {
-    question: '¿Ofrecen financiación?',
-    answer:
-      '[FINANCING] — indique aquí si hay financiación disponible y a través de quién. No lo deje vago: es una de las preguntas más habituales en un proyecto de este tamaño.',
   },
   {
     question: '¿Hacen obra comercial?',

@@ -47,7 +47,7 @@ export const areas: Area[] = [
     noteEs: 'Patios pequeños y muy aprovechados, donde cada metro de sombra útil cuenta y las líneas limpias ganan al volumen.',
     landing: '/hialeah-pergolas/',
   },
-  { name: 'Doral', county: 'Miami-Dade', note: 'Newer construction and HOA neighbourhoods that expect a clean, engineered look.', noteEs: 'Construcción reciente y barrios con HOA que esperan un acabado limpio y bien resuelto.' },
+  { name: 'Doral', county: 'Miami-Dade', note: 'Newer construction and HOA neighborhoods that expect a clean, engineered look.', noteEs: 'Construcción reciente y barrios con HOA que esperan un acabado limpio y bien resuelto.' },
   { name: 'Coral Gables', county: 'Miami-Dade', note: 'Mature canopy and design-sensitive streets where the structure has to defer to the house.', noteEs: 'Copa de árboles madura y calles exigentes en diseño, donde la estructura tiene que ceder el protagonismo a la casa.' },
   { name: 'Cutler Bay', county: 'Miami-Dade', note: 'Open coastal-edge lots with real exposure to onshore wind.', noteEs: 'Parcelas abiertas en el borde costero, con exposición real al viento de mar.' },
   { name: 'Palmetto Bay', county: 'Miami-Dade', note: 'Large lots and pool decks with room for a full freestanding structure.', noteEs: 'Parcelas grandes y terrazas de piscina con sitio para una estructura exenta completa.' },

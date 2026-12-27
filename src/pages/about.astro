@@ -15,7 +15,6 @@ const description =
 
 const crumbs = [{ label: 'About Us' }];
 
-const licence = real(site.licenseNumber);
 
 const schema = [
   organizationSchema(),
@@ -37,10 +36,10 @@ const schema = [
         <h2>What we do</h2>
         <p>
           Two kinds of structure, done properly. Modern engineered{' '}
-          <a href="/pergolas/">pergolas and cabanas</a> — aluminium or timber, open, louvered
+          <a href="/pergolas/">pergolas and cabanas</a> — aluminum or wood, open, louvered
           or solid-roofed, carrying lighting, fans, kitchens, televisions and screening. And
           traditional{' '}
-          <a href="/tiki-huts/">tiki and chickee huts</a> — an open timber frame under a
+          <a href="/tiki-huts/">tiki and chickee huts</a> — an open wood frame under a
           steeply pitched palm-thatch roof, which is still the best pure shade structure ever
           built for this climate.
         </p>
@@ -103,41 +102,7 @@ const schema = [
     dark
   />
 
-  <section class="section">
-    <div class="shell prose">
-      <h2>Credentials</h2>
-      <p>
-        This section is deliberately empty of claims. Years in business, project counts,
-        licence numbers, insurance details, awards and certifications are all things that
-        should only appear on a website when they are true and verifiable — so they are
-        placeholders until the business fills them in.
-      </p>
-      <ul class="credential-list">
-        <li>
-          <strong>Licence:</strong>{' '}
-          {licence ? licence : <span class="placeholder-token">[LICENSE_NUMBER]</span>}
-        </li>
-        <li>
-          <strong>Insurance:</strong> <span class="placeholder-token">[INSURANCE_DETAILS]</span>
-        </li>
-        <li>
-          <strong>Years in business:</strong>{' '}
-          <span class="placeholder-token">[YEARS_IN_BUSINESS]</span>
-        </li>
-        <li>
-          <strong>Warranty:</strong> <span class="placeholder-token">[WARRANTY_TERMS]</span>
-        </li>
-        <li>
-          <strong>Google Business Profile:</strong>{' '}
-          <span class="placeholder-token">[GOOGLE_BUSINESS_PROFILE]</span>
-        </li>
-      </ul>
-      <p class="credential-note">
-        Filling these in is the single highest-value content change available on this site —
-        both for visitors deciding whether to trust the business and for local search.
-      </p>
-    </div>
-  </section>
+
 
   <CtaBand
     title="Want to talk it through?"
@@ -153,23 +118,4 @@ const schema = [
   .side-figure :global(img) { width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
   .side-figure figcaption { margin-top: 0.7rem; font-size: 0.88rem; color: var(--ink-faint); line-height: 1.6; }
 
-  .credential-list {
-    list-style: none;
-    padding: 0;
-    display: grid;
-    gap: 0.6rem;
-    margin-top: var(--space-m);
-  }
-  .credential-list li {
-    padding: 0.65rem 0.9rem;
-    background: var(--sand-100);
-    border-radius: var(--radius);
-    border: 1px solid var(--line);
-    font-size: 0.96rem;
-  }
-  .credential-note { font-size: 0.93rem; color: var(--ink-faint); }
-
-  @media (min-width: 62rem) {
-    .split { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--space-2xl); align-items: start; }
-  }
 </style>

@@ -12,28 +12,22 @@
  * and replace this component with <Gallery projects={projectsIn('tiki-huts')} />.
  */
 
-import { defaultLang, localizePath, type Lang } from '../i18n';
-import { useTranslations } from '../i18n/ui';
+import { defaultLang, type Lang } from '../i18n';
 
 export interface Props {
   lang?: Lang;
-  /** Shown to visitors above the drawing. */
-  caption?: string;
+
   compact?: boolean;
 }
 
 const { lang = defaultLang, ...rest } = Astro.props;
-const t = useTranslations(lang);
-const { caption = t('tiki.caption'), compact = false } = rest;
+const { compact = false } = rest;
 ---
 
 <figure class:list={['tiki-figure', compact && 'tiki-figure-compact']}>
   <div class="tiki-art">
     <svg viewBox="0 0 400 260" role="img" aria-labelledby="tiki-art-title" class="tiki-svg">
-      <title id="tiki-art-title">
-        Line drawing of an open-sided chickee hut: four corner posts carrying a steeply
-        pitched palm-thatch roof over an open deck.
-      </title>
+      <title id="tiki-art-title">{lang === 'es' ? 'Techo de palma sobre cuatro postes' : 'Palm thatch roof on four posts'}</title>
       <defs>
         <pattern id="thatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
           <path d="M0 7h9" stroke="currentColor" stroke-width="1" opacity="0.4" />
@@ -62,18 +56,7 @@ const { caption = t('tiki.caption'), compact = false } = rest;
     </svg>
   </div>
 
-  <figcaption class="tiki-caption">
-    <p class="tiki-caption-lead">{caption}</p>
-    <p class="tiki-caption-note">
-      Every photograph on this site is a structure we actually built, so nothing goes here
-      until the tiki hut photography does. Placeholder tag for the site owner:{' '}
-      <span class="placeholder-token">[TIKI_HUT_PHOTOS_NEEDED]</span>
-    </p>
-    <p class="tiki-caption-note">
-      {t('tiki.meanwhile')} <a href={localizePath('/gallery/', lang)}>{t('tiki.galleryLink')}</a> shows
-      the framing, finishing and site work that go into every structure we build.
-    </p>
-  </figcaption>
+  <figcaption class="tiki-caption">{lang === 'es' ? 'Ilustración de un tiki hut con techo de palma.' : 'Illustration of a tiki hut with a palm thatch roof.'}</figcaption>
 </figure>
 
 <style>

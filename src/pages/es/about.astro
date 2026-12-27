@@ -16,7 +16,6 @@ const description =
 
 const crumbs = [{ label: 'Nosotros' }];
 
-const licence = real(site.licenseNumber);
 
 const schema = [
   organizationSchema(),
@@ -111,42 +110,7 @@ const schema = [
 
   <ValueProps lang={lang} eyebrow="Cómo construimos" title="Lo que nos importa, por orden" dark />
 
-  <section class="section">
-    <div class="shell prose">
-      <h2>Credenciales</h2>
-      <p>
-        Esta sección está deliberadamente vacía de afirmaciones. Los años de actividad, el
-        número de proyectos, el número de licencia, los datos del seguro, los premios y las
-        certificaciones son cosas que solo deberían aparecer en una web cuando son ciertas y
-        verificables — así que se quedan como marcadores hasta que el negocio los rellene.
-      </p>
-      <ul class="credential-list">
-        <li>
-          <strong>Licencia:</strong>{' '}
-          {licence ? licence : <span class="placeholder-token">[LICENSE_NUMBER]</span>}
-        </li>
-        <li>
-          <strong>Seguro:</strong> <span class="placeholder-token">[INSURANCE_DETAILS]</span>
-        </li>
-        <li>
-          <strong>Años de actividad:</strong>{' '}
-          <span class="placeholder-token">[YEARS_IN_BUSINESS]</span>
-        </li>
-        <li>
-          <strong>Garantía:</strong> <span class="placeholder-token">[WARRANTY_TERMS]</span>
-        </li>
-        <li>
-          <strong>Perfil de Google Business:</strong>{' '}
-          <span class="placeholder-token">[GOOGLE_BUSINESS_PROFILE]</span>
-        </li>
-      </ul>
-      <p class="credential-note">
-        Rellenar esto es el cambio de contenido de mayor valor que se puede hacer en esta web
-        — tanto para los visitantes que deciden si fiarse del negocio como para la búsqueda
-        local.
-      </p>
-    </div>
-  </section>
+
 
   <CtaBand
     lang={lang}
@@ -162,23 +126,4 @@ const schema = [
   .side-figure :global(img) { width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
   .side-figure figcaption { margin-top: 0.7rem; font-size: 0.88rem; color: var(--ink-faint); line-height: 1.6; }
 
-  .credential-list {
-    list-style: none;
-    padding: 0;
-    display: grid;
-    gap: 0.6rem;
-    margin-top: var(--space-m);
-  }
-  .credential-list li {
-    padding: 0.65rem 0.9rem;
-    background: var(--sand-100);
-    border-radius: var(--radius);
-    border: 1px solid var(--line);
-    font-size: 0.96rem;
-  }
-  .credential-note { font-size: 0.93rem; color: var(--ink-faint); }
-
-  @media (min-width: 62rem) {
-    .split { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--space-2xl); align-items: start; }
-  }
 </style>
