@@ -1,9 +1,16 @@
 # Machin Solutions — estado del proyecto
 
-**27 de diciembre de 2026 · último cambio funcional a299f34.** Sitio bilingüe con
+**27 de diciembre de 2026 · último cambio funcional 2b0b39b.** Sitio bilingüe con
 llamada móvil en cabecera y portada, presupuestos por correo o SMS, enlaces de proyectos,
 privacidad y medición opcional. Inglés de EE. UU. El presupuesto por escrito sigue a la
 visita. Las fotos y medidas sirven para orientar sobre opciones y factores de costo.
+
+En la segunda revisión se adelantaron los botones de pérgolas a la foto en móvil
+y tableta (1a4acfb), se aclaró la orientación previa a la visita en About y se
+acortaron las descripciones de Hialeah, instalación y tiki huts en ambos idiomas.
+Se repitieron los 24 casos de navegador con éxito. Se interceptaron los enlaces
+de correo y SMS para validar sus borradores sin enviar mensajes. Las tres fuentes
+de Miami-Dade continuaron devolviendo 403.
 
 Machi sigue siendo una guía local EN/ES, sin envío ni almacenamiento de conversaciones.
 Su botón está antes del pie, dentro del flujo de página, para evitar superposiciones.
@@ -202,7 +209,7 @@ Una página nueva de ciudad necesita contenido propio o no debe existir.
 
 ## 6. Datos del negocio — `src/config/site.ts`
 
-**Todo dato del negocio vive aquí y sólo aquí.** Cambiarlo aquí lo actualiza en las 21
+**Todo dato del negocio vive aquí y sólo aquí.** Cambiarlo aquí lo actualiza en las 44
 páginas, el header, el footer, los CTA, el JSON-LD y las etiquetas Open Graph. Si te
 piden cambiar un teléfono, un correo o una URL de perfil, se toca este archivo, no las
 páginas.
